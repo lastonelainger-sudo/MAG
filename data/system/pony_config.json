@@ -1,0 +1,642 @@
+{
+  "version": "2.2.0",
+  "description": "Pony Diffusion V6 - Complete Configuration (negative_injection synced with NEG_PRESETS)",
+  "last_updated": "2026-02-20",
+  "detection": {
+    "model_keywords": [
+      "pony",
+      "ponyxl",
+      "pony diffusion",
+      "pdxl",
+      "pony v6",
+      "ponyrealism",
+      "pony_"
+    ],
+    "auto_detect": true,
+    "confidence_threshold": 0.7
+  },
+  "pony_specific": {
+    "required_prefix": "score_9, score_8_up, score_7_up, source_anime",
+    "auto_add_if_missing": true,
+    "force_order": true,
+    "validate_tags": true
+  },
+  "tag_order": [
+    "rating",
+    "quality_scores",
+    "source_type",
+    "character_count",
+    "gender",
+    "character_name",
+    "age",
+    "body_type",
+    "breast_size",
+    "skin_tone",
+    "hair_length",
+    "hair_style",
+    "hair_color",
+    "eye_color",
+    "expression",
+    "face_details",
+    "outfit",
+    "outfit_state",
+    "accessories",
+    "pose_action",
+    "sex_positions",
+    "oral_acts",
+    "penetration_type",
+    "group_acts",
+    "sexual_fluids",
+    "sexual_intensity",
+    "sexual_state",
+    "location",
+    "time_of_day",
+    "weather",
+    "lighting",
+    "camera_angle",
+    "camera_shot",
+    "background",
+    "effects",
+    "quality_modifiers"
+  ],
+  "categories": {
+    "quality_scores": {
+      "priority": 1,
+      "position": "first",
+      "description": "คะแนนคุณภาพ Pony (บังคับต้องมี)",
+      "required": true,
+      "tags": [
+        "score_9",
+        "score_8_up",
+        "score_7_up",
+        "score_6_up",
+        "score_5_up",
+        "score_4_up"
+      ],
+      "default": "score_9, score_8_up, score_7_up",
+      "master_section": "01_🦄 คุณภาพ (Pony Quality)",
+      "auto_add": true
+    },
+    "source_type": {
+      "priority": 2,
+      "position": "after_quality",
+      "description": "ประเภทของภาพต้นฉบับ",
+      "tags": [
+        "source_anime",
+        "source_cartoon",
+        "source_furry",
+        "source_pony",
+        "source_filmmaker"
+      ],
+      "default": "source_anime"
+    },
+    "rating": {
+      "priority": 3,
+      "position": "after_source",
+      "description": "เรทติ้งเนื้อหา",
+      "required": false,
+      "tags": [
+        "rating_safe",
+        "rating_questionable",
+        "rating_explicit"
+      ],
+      "default": "rating_explicit",
+      "master_section": "00_🔞 เรทติ้ง (Rating)"
+    },
+    "character_count": {
+      "priority": 4,
+      "position": "after_rating",
+      "description": "จำนวนตัวละคร",
+      "required": false,
+      "tags": [
+        "solo",
+        "1girl",
+        "1boy",
+        "1girl",
+        "1boy",
+        "1girl 1boy",
+        "female/female",
+        "male/male"
+      ],
+      "master_section": "02_👤 ตัวละคร"
+    },
+    "gender": {
+      "priority": 5,
+      "tags": [
+        "female",
+        "male",
+        "futanari",
+        "androgynous"
+      ]
+    },
+    "age": {
+      "priority": 6,
+      "tags": [
+        "teen",
+        "teenager",
+        "young adult",
+        "adult",
+        "mature"
+      ]
+    },
+    "body_type": {
+      "priority": 7,
+      "position": "after_age",
+      "description": "รูปร่าง",
+      "required": false,
+      "tags": [
+        "slim",
+        "slender",
+        "curvy",
+        "hourglass figure",
+        "athletic",
+        "fit",
+        "plump",
+        "chubby"
+      ],
+      "master_section": "05_🍑 รูปร่าง"
+    },
+    "breast_size": {
+      "priority": 8,
+      "position": "after_body_type",
+      "description": "สัดส่วน",
+      "required": false,
+      "tags": [
+        "flat chest",
+        "small breasts",
+        "medium breasts",
+        "large breasts",
+        "huge breasts",
+        "gigantic breasts"
+      ],
+      "master_section": "04_🍈 สัดส่วน"
+    },
+    "skin_tone": {
+      "priority": 9,
+      "position": "after_body_type",
+      "description": "ผิวพรรณ",
+      "required": false,
+      "tags": [
+        "pale skin",
+        "fair skin",
+        "light skin",
+        "tan",
+        "tanned",
+        "dark skin"
+      ],
+      "master_section": "06_🖍️ ผิวพรรณ"
+    },
+    "hair_length": {
+      "priority": 10,
+      "position": "after_skin",
+      "description": "ทรงผม - ความยาว",
+      "required": false,
+      "tags": [
+        "short hair",
+        "medium hair",
+        "long hair",
+        "very long hair"
+      ],
+      "master_section": "03_💆 ทรงผม"
+    },
+    "hair_style": {
+      "priority": 11,
+      "position": "after_skin",
+      "description": "ทรงผม - สไตล์",
+      "required": false,
+      "tags": [
+        "straight hair",
+        "wavy hair",
+        "curly hair",
+        "ponytail",
+        "twintails",
+        "braid",
+        "bun",
+        "bangs",
+        "hime cut"
+      ],
+      "master_section": "03_💆 ทรงผม"
+    },
+    "hair_color": {
+      "priority": 12,
+      "position": "after_skin",
+      "description": "ทรงผม - สี",
+      "required": false,
+      "tags": [
+        "black hair",
+        "brown hair",
+        "blonde hair",
+        "red hair",
+        "pink hair",
+        "purple hair",
+        "blue hair",
+        "green hair",
+        "white hair",
+        "silver hair",
+        "multicolored hair"
+      ],
+      "master_section": "03_💆 ทรงผม"
+    },
+    "eye_color": {
+      "priority": 13,
+      "position": "after_hair",
+      "description": "สีตา",
+      "required": false,
+      "tags": [
+        "blue eyes",
+        "green eyes",
+        "brown eyes",
+        "red eyes",
+        "purple eyes",
+        "yellow eyes",
+        "golden eyes",
+        "heterochromia"
+      ],
+      "master_section": "07_👁️ สีตา"
+    },
+    "expression": {
+      "priority": 14,
+      "tags": [
+        "smile",
+        "smiling",
+        "grin",
+        "blush",
+        "blushing",
+        "nervous",
+        "happy",
+        "sad",
+        "angry",
+        "embarrassed",
+        "seductive smile",
+        "ahegao"
+      ]
+    },
+    "face_details": {
+      "priority": 15,
+      "position": "after_eye_color",
+      "description": "รายละเอียด",
+      "required": false,
+      "master_section": "08_📝 รายละเอียด"
+    },
+    "outfit": {
+      "priority": 16,
+      "tags": [
+        "nude",
+        "naked",
+        "school uniform",
+        "office lady",
+        "maid",
+        "nurse",
+        "bunny suit",
+        "lingerie",
+        "bikini",
+        "swimsuit",
+        "kimono",
+        "dress"
+      ]
+    },
+    "outfit_state": {
+      "priority": 17,
+      "tags": [
+        "clothed",
+        "partially clothed",
+        "undressing"
+      ]
+    },
+    "accessories": {
+      "priority": 18,
+      "tags": [
+        "glasses",
+        "earrings",
+        "necklace",
+        "bracelet"
+      ]
+    },
+    "pose_action": {
+      "priority": 19,
+      "tags": [
+        "standing",
+        "sitting",
+        "lying",
+        "kneeling",
+        "walking",
+        "running",
+        "looking at viewer",
+        "looking back",
+        "from behind",
+        "all fours",
+        "squatting",
+        "bent over"
+      ]
+    },
+    "sex_positions": {
+      "priority": 20,
+      "position": "after_pose",
+      "description": "ท่า Sex หลัก (เลือกได้อย่างเดียว)",
+      "required": false,
+      "conflict_group": "main_position",
+      "tags": [
+        "missionary",
+        "doggystyle",
+        "doggy style",
+        "cowgirl",
+        "reverse cowgirl",
+        "mating press",
+        "prone bone",
+        "spooning",
+        "standing sex",
+        "sitting sex",
+        "suspended congress",
+        "lotus position"
+      ],
+      "conflicts_with": [
+        "standing",
+        "sitting",
+        "lying"
+      ],
+      "requires_mode": [
+        "couple",
+        "group"
+      ],
+      "master_section": "🔞 Sex Positions"
+    },
+    "oral_acts": {
+      "priority": 21,
+      "position": "after_positions",
+      "description": "การกระทำทาง Oral",
+      "required": false,
+      "tags": [
+        "blowjob",
+        "fellatio",
+        "deepthroat",
+        "irrumatio",
+        "cunnilingus",
+        "pussy licking",
+        "face sitting",
+        "rimming",
+        "analingus",
+        "ass licking",
+        "69",
+        "sixty-nine",
+        "mutual oral"
+      ],
+      "requires_mode": [
+        "couple",
+        "group",
+        "solo"
+      ],
+      "master_section": "🔞 Oral Acts"
+    },
+    "penetration_type": {
+      "priority": 22,
+      "position": "after_oral",
+      "description": "ประเภทการแทรกซอน",
+      "required": false,
+      "tags": [
+        "vaginal sex",
+        "vaginal penetration",
+        "pussy fucking",
+        "anal sex",
+        "anal penetration",
+        "ass fucking",
+        "double penetration",
+        "dp",
+        "triple penetration",
+        "airtight",
+        "all holes filled"
+      ],
+      "requires_mode": [
+        "couple",
+        "group"
+      ],
+      "master_section": "🔞 Penetration"
+    },
+    "group_acts": {
+      "priority": 23,
+      "position": "after_penetration",
+      "description": "การกระทำแบบกลุ่ม",
+      "required": false,
+      "tags": [
+        "gangbang",
+        "reverse gangbang",
+        "bukkake",
+        "gokkun",
+        "spit roast",
+        "surrounded",
+        "taking turns",
+        "waiting in line",
+        "orgy",
+        "multiple penetration",
+        "group sex"
+      ],
+      "requires_mode": [
+        "group"
+      ],
+      "requires_count": "3+",
+      "master_section": "🔞 Group Acts"
+    },
+    "sexual_fluids": {
+      "priority": 24,
+      "position": "after_group",
+      "description": "ของเหลวทางเพศ",
+      "required": false,
+      "tags": [
+        "cum",
+        "semen",
+        "ejaculation",
+        "cumming",
+        "creampie",
+        "cum inside",
+        "internal cumshot",
+        "cum outside",
+        "cum on body",
+        "cum on face",
+        "facial",
+        "cum on breasts",
+        "cum on ass",
+        "bukkake cumshot",
+        "excessive cum",
+        "cum pool",
+        "squirting",
+        "female ejaculation",
+        "pussy juice"
+      ],
+      "master_section": "🔞 Sexual Fluids"
+    },
+    "sexual_intensity": {
+      "priority": 25,
+      "position": "after_fluids",
+      "description": "ความเข้มข้นทางเพศ",
+      "required": false,
+      "tags": [
+        "rough sex",
+        "gentle sex",
+        "passionate",
+        "intense",
+        "wild",
+        "aggressive",
+        "vigorous",
+        "hard",
+        "fast",
+        "slow",
+        "teasing",
+        "foreplay"
+      ],
+      "master_section": "🔞 Intensity"
+    },
+    "sexual_state": {
+      "priority": 26,
+      "position": "after_intensity",
+      "description": "สถานะทางเพศ",
+      "required": false,
+      "tags": [
+        "orgasm",
+        "climax",
+        "ahegao",
+        "fucked silly",
+        "mind break",
+        "pleasure face",
+        "ecstasy",
+        "moaning",
+        "panting",
+        "sweating",
+        "trembling",
+        "exhausted",
+        "passed out",
+        "afterglow"
+      ],
+      "master_section": "🔞 Sexual State"
+    },
+    "location": {
+      "priority": 27,
+      "tags": [
+        "bedroom",
+        "bathroom",
+        "classroom",
+        "office",
+        "beach",
+        "forest",
+        "city",
+        "indoors",
+        "outdoors"
+      ]
+    },
+    "time_of_day": {
+      "priority": 28,
+      "tags": [
+        "day",
+        "night",
+        "sunset",
+        "sunrise",
+        "dusk",
+        "dawn"
+      ]
+    },
+    "weather": {
+      "priority": 29,
+      "tags": [
+        "sunny",
+        "cloudy",
+        "rainy",
+        "snowy",
+        "foggy"
+      ]
+    },
+    "lighting": {
+      "priority": 30,
+      "tags": [
+        "cinematic lighting",
+        "soft lighting",
+        "natural lighting",
+        "volumetric lighting",
+        "rim lighting",
+        "backlighting"
+      ]
+    },
+    "camera_angle": {
+      "priority": 31,
+      "tags": [
+        "pov",
+        "from above",
+        "from below",
+        "low angle",
+        "high angle",
+        "dutch angle"
+      ]
+    },
+    "camera_shot": {
+      "priority": 32,
+      "tags": [
+        "full body",
+        "upper body",
+        "close-up",
+        "portrait",
+        "cowboy shot",
+        "headshot"
+      ]
+    },
+    "background": {
+      "priority": 33,
+      "tags": [
+        "simple background",
+        "white background",
+        "gradient background",
+        "detailed background",
+        "blurred background",
+        "depth of field"
+      ]
+    },
+    "effects": {
+      "priority": 34,
+      "tags": [
+        "sparkles",
+        "particles",
+        "motion blur",
+        "lens flare",
+        "bloom",
+        "chromatic aberration"
+      ]
+    },
+    "quality_modifiers": {
+      "priority": 35,
+      "tags": [
+        "masterpiece",
+        "best quality",
+        "high quality",
+        "ultra detailed",
+        "8k",
+        "highly detailed"
+      ]
+    }
+  },
+  "optimization_rules": {
+    "remove_duplicates": true,
+    "merge_similar": true,
+    "maintain_weight_syntax": true,
+    "preserve_parentheses": true,
+    "auto_optimize": true,
+    "force_pony_order": true,
+    "add_missing_quality": true,
+    "preserve_weights": true
+  },
+  "quality_injection": {
+    "enabled": true,
+    "default_prefix": "score_9, score_8_up, score_7_up, source_anime",
+    "position": "first",
+    "force_inject": true
+  },
+  "negative_injection": {
+    "enabled": true,
+    "default_negative": "score_6, score_5, score_4, score_3, score_2, score_1, source_pony, source_furry, source_cartoon, source_western, worst quality, low quality, bad quality, normal quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, extra limbs, missing limbs, fused fingers, malformed hands, ugly, deformed, disfigured, mutated, watermark, text, signature, username, artist name, blurry, out of focus, jpeg artifacts, compression artifacts",
+    "position": "append",
+    "force_inject": true
+  },
+  "messages": {
+    "detected": "🦄 ตรวจพบ Pony Model - กำลังจัดเรียง Tags...",
+    "optimized": "✅ จัดเรียง Tags ตาม Pony Standard แล้ว",
+    "added_prefix": "➕ เพิ่ม Prefix: {tags}",
+    "added_negative": "➕ เพิ่ม Negative: {tags}",
+    "reordered": "📊 จัดเรียง {count} tags ใหม่",
+    "no_changes": "ℹ️ Tags อยู่ในลำดับที่ถูกต้องแล้ว"
+  }
+}

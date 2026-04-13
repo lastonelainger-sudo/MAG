@@ -1,0 +1,1565 @@
+{
+  "_comment": "เพิ่มสูตรสำเร็จ custom ที่นี่ — จะโหลดอัตโนมัติใน Quick Recipe panel",
+  "recipes": [
+    {
+      "id": "fantasy_elf_female",
+      "cat": "🧙 แฟนตาซี",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🧝",
+      "label": "เอลฟ์ (♀)",
+      "desc": "หญิงเอลฟ์ · หูแหลม · ชุดเกราะ",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "elf",
+            "pointy ears",
+            "long hair",
+            "beautiful",
+            "fantasy armor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fantasy_demon_female",
+      "cat": "🧙 แฟนตาซี",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "😈",
+      "label": "ปีศาจ (♀)",
+      "desc": "สาวปีศาจ · เขา · หาง",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "demon girl",
+            "demon horns",
+            "tail",
+            "dark wings",
+            "red eyes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fantasy_angel_female",
+      "cat": "🧙 แฟนตาซี",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "👼",
+      "label": "นางฟ้า (♀)",
+      "desc": "ปีกขาว · รัศมี · ศักดิ์สิทธิ์",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "angel",
+            "angel wings",
+            "halo",
+            "white hair",
+            "divine light"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fantasy_vampire_female",
+      "cat": "🧙 แฟนตาซี",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🧛",
+      "label": "แวมไพร์ (♀)",
+      "desc": "เขี้ยว · ผิวซีด · โกธิค",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "vampire",
+            "vampire fangs",
+            "red eyes",
+            "pale skin",
+            "gothic dress"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fantasy_witch_female",
+      "cat": "🧙 แฟนตาซี",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🧙",
+      "label": "แม่มด (♀)",
+      "desc": "หมวกแหลม · ไม้กายสิทธิ์",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "witch",
+            "witch hat",
+            "magic wand",
+            "cape",
+            "magic aura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fantasy_mermaid_female",
+      "cat": "🧙 แฟนตาซี",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🧜",
+      "label": "นางเงือก (♀)",
+      "desc": "หางปลา · ใต้น้ำ",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "mermaid",
+            "fish tail",
+            "underwater",
+            "long hair",
+            "seashell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fantasy_succubus",
+      "cat": "🧙 แฟนตาซี",
+      "gender": "female",
+      "rating": "ecchi",
+      "mode": "solo",
+      "emoji": "🔮",
+      "label": "ซัคคิวบัส",
+      "desc": "ปีศาจยั่วยวน · ปีกค้างคาว",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "succubus",
+            "demon horns",
+            "bat wings",
+            "tail",
+            "seductive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fantasy_elf_male",
+      "cat": "🧙 แฟนตาซี",
+      "gender": "male",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🧝",
+      "label": "เอลฟ์ (♂)",
+      "desc": "ชายเอลฟ์ · นักธนู",
+      "chars": [
+        {
+          "gender": "male",
+          "tags": [
+            "male elf",
+            "pointy ears",
+            "long hair",
+            "bow and arrow",
+            "forest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kemono_catgirl",
+      "cat": "🐾 Kemono",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🐱",
+      "label": "สาวแมว",
+      "desc": "nekomimi · หูแมว · น่ารัก",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "cat girl",
+            "cat ears",
+            "cat tail",
+            "cute",
+            "neko"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kemono_foxgirl",
+      "cat": "🐾 Kemono",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🦊",
+      "label": "สาวจิ้งจอก",
+      "desc": "kitsune · หูจิ้งจอก",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "fox girl",
+            "fox ears",
+            "fox tail",
+            "kitsune",
+            "japanese clothes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kemono_bunny",
+      "cat": "🐾 Kemono",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🐰",
+      "label": "สาวกระต่าย",
+      "desc": "rabbit girl · หูฟู · น่ารัก",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "rabbit girl",
+            "bunny ears",
+            "bunny tail",
+            "cute",
+            "fluffy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kemono_wolf",
+      "cat": "🐾 Kemono",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🐺",
+      "label": "สาวหมาป่า",
+      "desc": "wolf girl · ดุ · ผมเงิน",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "wolf girl",
+            "wolf ears",
+            "wolf tail",
+            "fierce",
+            "silver hair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kemono_dragon",
+      "cat": "🐾 Kemono",
+      "gender": "female",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🐉",
+      "label": "สาวมังกร",
+      "desc": "เขา · เกล็ด · หางมังกร",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": [
+            "dragon girl",
+            "dragon horns",
+            "dragon tail",
+            "scales",
+            "fantasy armor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kemono_catboy",
+      "cat": "🐾 Kemono",
+      "gender": "male",
+      "rating": "sfw",
+      "mode": "solo",
+      "emoji": "🐱",
+      "label": "หนุ่มแมว",
+      "desc": "cat boy · หูแมว · น่ารัก",
+      "chars": [
+        {
+          "gender": "male",
+          "tags": [
+            "cat boy",
+            "cat ears",
+            "cat tail",
+            "neko",
+            "cute male"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dx888_solo_w1",
+      "cat": "🔞 DX888 Solo",
+      "gender": "female",
+      "rating": "nsfw",
+      "mode": "solo",
+      "emoji": "🎬",
+      "label": "Solo W1",
+      "desc": "solo · ยืน · เปิดเสื้อ",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        ":d",
+        "breasts",
+        "breath",
+        "cowboy shot",
+        "groin",
+        "looking at viewer",
+        "navel",
+        "nipples",
+        "open clothes",
+        "open mouth",
+        "presenting",
+        "pussy",
+        "smile",
+        "solo",
+        "standing",
+        "steam",
+        "stomach",
+        "sweat",
+        "thighs",
+        "(head tilt:1.2)",
+        "(half-closed eyes:1.1)"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_solo_w1.jpeg"
+    },
+    {
+      "id": "dx888_solo_w2",
+      "cat": "🔞 DX888 Solo",
+      "gender": "female",
+      "rating": "nsfw",
+      "mode": "solo",
+      "emoji": "🎬",
+      "label": "Solo W2",
+      "desc": "solo · นอน · แหวก",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "anus",
+        "barefoot",
+        "blush",
+        "breasts",
+        "clitoral hood",
+        "clitoris",
+        "closed mouth",
+        "feet",
+        "female pubic hair",
+        "leg grab",
+        "looking at viewer",
+        "nipples",
+        "nude",
+        "panties",
+        "panties around one ankle",
+        "(presenting:1.2)",
+        "pussy",
+        "smile",
+        "soles",
+        "solo",
+        "sweat",
+        "spread legs",
+        "dutch angle",
+        "perspective"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_solo_w2.jpeg"
+    },
+    {
+      "id": "dx888_solo_w3",
+      "cat": "🔞 DX888 Solo",
+      "gender": "female",
+      "rating": "nsfw",
+      "mode": "solo",
+      "emoji": "🎬",
+      "label": "Solo W3",
+      "desc": "solo · หันหลัง · งอตัว",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "anus",
+        "ass",
+        "from below",
+        "no panties",
+        "(presenting:1.2)",
+        "pussy",
+        "smile",
+        "solo",
+        "(spread ass:1.2)",
+        "sweat",
+        "thighs",
+        "head tilt",
+        "twisted torso",
+        "looking back",
+        "perspective"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_solo_w3.jpeg"
+    },
+    {
+      "id": "dx888_solo_w4",
+      "cat": "🔞 DX888 Solo",
+      "gender": "female",
+      "rating": "nsfw",
+      "mode": "solo",
+      "emoji": "🎬",
+      "label": "Solo W4",
+      "desc": "solo · ยกกระโปรง",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "blush",
+        "closed mouth",
+        "clothes lift",
+        "cowboy shot",
+        "embarrassed",
+        "hands up",
+        "lifting own clothes",
+        "looking at viewer",
+        "nose blush",
+        "panties",
+        "presenting",
+        "skirt lift",
+        "solo",
+        "straight-on",
+        "from below"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_solo_w4.jpeg"
+    },
+    {
+      "id": "dx888_solo_w5",
+      "cat": "🔞 DX888 Solo",
+      "gender": "female",
+      "rating": "nsfw",
+      "mode": "solo",
+      "emoji": "🎬",
+      "label": "Solo W5",
+      "desc": "solo · นอน · แหวกหีตัวเอง",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "blush",
+        "breasts",
+        "clitoris",
+        "completely nude",
+        "looking at viewer",
+        "lying",
+        "navel",
+        "nipples",
+        "nude",
+        "on back",
+        "open mouth",
+        "(presenting:1.1)",
+        "pussy",
+        "pussy juice",
+        "smile",
+        "solo",
+        "spread legs",
+        "spread pussy",
+        "(spreading own pussy:1.1)",
+        "sweat"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_solo_w5.jpeg"
+    },
+    {
+      "id": "dx888_solo_w6",
+      "cat": "🔞 DX888 Solo",
+      "gender": "female",
+      "rating": "nsfw",
+      "mode": "solo",
+      "emoji": "🎬",
+      "label": "Solo W6",
+      "desc": "solo · นั่งยอง · โชว์",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "anus",
+        "arm support",
+        "ass",
+        "blush",
+        "closed mouth",
+        "full body",
+        "leaning back",
+        "nipples",
+        "nude",
+        "presenting",
+        "pussy",
+        "smile",
+        "solo",
+        "spread legs",
+        "squatting"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_solo_w6.jpeg"
+    },
+    {
+      "id": "dx888_solo_w7",
+      "cat": "🔞 DX888 Solo",
+      "gender": "female",
+      "rating": "nsfw",
+      "mode": "solo",
+      "emoji": "🎬",
+      "label": "Solo W7",
+      "desc": "solo · นอน · มองจากบน",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "breasts",
+        "clitoral hood",
+        "clitoris",
+        "looking at viewer",
+        "lying",
+        "no panties",
+        "no shoes",
+        "on back",
+        "embarrassed",
+        "blush",
+        "pussy",
+        "skindentation",
+        "solo",
+        "spread legs",
+        "(from above:1.2)",
+        "grabbing own thigh",
+        "dutch angle",
+        "legs up"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_solo_w7.jpeg"
+    },
+    {
+      "id": "dx888_solo_w8",
+      "cat": "🔞 DX888 Solo",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Solo W8",
+      "desc": "POV · ดูด · oral",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "armpit crease",
+        "between legs",
+        "blush",
+        "breasts",
+        "collarbone",
+        "completely nude",
+        "licking",
+        "licking penis",
+        "looking at viewer",
+        "nude",
+        "open mouth",
+        "oral",
+        "penis",
+        "pov",
+        "spread legs",
+        "teeth",
+        "tongue",
+        "tongue out",
+        "veins",
+        "veiny penis",
+        "huge penis",
+        "penis on face",
+        "penis grab",
+        "saliva trail"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_solo_w8.jpeg"
+    },
+    {
+      "id": "dx888_solo_w9",
+      "cat": "🔞 DX888 Solo",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Solo W9",
+      "desc": "POV · crotch · penis awe",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "blush",
+        "breasts",
+        "closed mouth",
+        "huge penis",
+        "nose blush",
+        "nude",
+        "penis",
+        "penis awe",
+        "penis on face",
+        "pov",
+        "pov crotch",
+        "precum",
+        "solo focus",
+        "upper body",
+        "wavy mouth",
+        "surprised",
+        "o_o",
+        "cheek poking"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_solo_w9.jpeg"
+    },
+    {
+      "id": "dx888_land_w1",
+      "cat": "🔞 DX888 Land",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Land W1",
+      "desc": "doggystyle · ahegao",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "ahegao",
+        "all fours",
+        "bottomless",
+        "cum on body",
+        "cum on legs",
+        "(doggystyle:1.2)",
+        "holding another's arm",
+        "looking up",
+        "open mouth",
+        "raised inner eyebrows",
+        "rolling eyes",
+        "saliva",
+        "sex",
+        "sex from behind",
+        "tongue out"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_land_w1.jpeg"
+    },
+    {
+      "id": "dx888_land_w2",
+      "cat": "🔞 DX888 Land",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Land W2",
+      "desc": "69 · all fours",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "69",
+        "all fours",
+        "ass",
+        "bra pull",
+        "breasts",
+        "clothes lift",
+        "clothes pull",
+        "cunnilingus",
+        "erection",
+        "feet out of frame",
+        "fellatio",
+        "(from side:1.2)",
+        "girl on top",
+        "grabbing another's ass",
+        "groping",
+        "lying",
+        "nipples",
+        "on back",
+        "oral",
+        "panties around one leg",
+        "penis",
+        "penis grab",
+        "profile"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_land_w2.jpeg"
+    },
+    {
+      "id": "dx888_land_w3",
+      "cat": "🔞 DX888 Land",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Land W3",
+      "desc": "69 · girl on top",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "69",
+        "breasts",
+        "caressing testicles",
+        "cum in mouth",
+        "cum overflow",
+        "fellatio",
+        "(girl on top:1.2)",
+        "lying",
+        "on back",
+        "oral",
+        "penis",
+        "slit pupils",
+        "testicles",
+        "solo focus",
+        "breast press",
+        "grabbing another's ass",
+        "half-closed eyes",
+        "dutch angle"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_land_w3.jpeg"
+    },
+    {
+      "id": "dx888_land_w4",
+      "cat": "🔞 DX888 Land",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Land W4",
+      "desc": "69 · handjob · spread",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "(69:1.2)",
+        "all fours",
+        "anus",
+        "arm support",
+        "ass",
+        "bottomless",
+        "clothes lift",
+        "erection",
+        "girl on top",
+        "handjob",
+        "imminent fellatio",
+        "looking back",
+        "looking at pussy",
+        "lying",
+        "on back",
+        "partially undressed",
+        "pussy",
+        "pussy juice",
+        "spread legs",
+        "(spreading another's pussy:1.2)",
+        "sweat",
+        "solo focus"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_land_w4.jpeg"
+    },
+    {
+      "id": "dx888_land_w5",
+      "cat": "🔞 DX888 Land",
+      "gender": "group",
+      "rating": "nsfw",
+      "mode": "group",
+      "emoji": "🎬",
+      "label": "Land W5",
+      "desc": "spitroast · MMF",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "2boys",
+        "arm support",
+        "blush",
+        "cowboy shot",
+        "erection",
+        "fellatio",
+        "from side",
+        "groin",
+        "group sex",
+        "hand on another's head",
+        "hetero",
+        "leg lift",
+        "mmf threesome",
+        "multiple boys",
+        "navel",
+        "nipples",
+        "no shoes",
+        "nude",
+        "oral",
+        "penis",
+        "pussy",
+        "pussy juice",
+        "sex from behind",
+        "solo focus",
+        "(spitroast:1.2)",
+        "standing on one leg",
+        "standing sex",
+        "stomach",
+        "sweat",
+        "testicles",
+        "thighs",
+        "threesome",
+        "trembling",
+        "twitching",
+        "vaginal"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_land_w5.jpeg"
+    },
+    {
+      "id": "dx888_land_w6",
+      "cat": "🔞 DX888 Land",
+      "gender": "group",
+      "rating": "nsfw",
+      "mode": "group",
+      "emoji": "🎬",
+      "label": "Land W6",
+      "desc": "pitroast · MMF · DP",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "2boys",
+        "bent over",
+        "bottomless",
+        "breasts",
+        "clothed sex",
+        "double penetration",
+        "fellatio",
+        "grabbing another's ass",
+        "grabbing another's head",
+        "groping",
+        "group sex",
+        "hetero",
+        "mmf threesome",
+        "multiple boys",
+        "oral",
+        "ponytail",
+        "saliva",
+        "sex",
+        "sex from behind",
+        "pitroast",
+        "standing",
+        "standing sex",
+        "stray pubic hair",
+        "sweat",
+        "testicles",
+        "threesome",
+        "veins",
+        "veiny penis",
+        "hands on own knees",
+        "(perspective:1.2)",
+        "rolling eyes"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_land_w6.jpeg"
+    },
+    {
+      "id": "dx888_land_w7",
+      "cat": "🔞 DX888 Land",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Land W7",
+      "desc": "kneeling · vaginal · side",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "1boy",
+        "blush",
+        "breasts",
+        "completely nude",
+        "hetero",
+        "leg up",
+        "looking at another",
+        "navel",
+        "nipples",
+        "nude",
+        "open mouth",
+        "penis",
+        "pussy",
+        "sex",
+        "stomach",
+        "thighs",
+        "tongue",
+        "vaginal",
+        "(kneeling:1.2)",
+        "grabbing another's thighs",
+        "(on side:1.2)",
+        "solo focus"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_land_w7.jpeg"
+    },
+    {
+      "id": "dx888_land_w8",
+      "cat": "🔞 DX888 Land",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Land W8",
+      "desc": "amazon position · cum",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "(amazon position:1.2)",
+        "ankle grab",
+        "assertive female",
+        "breasts",
+        "completely nude",
+        "cum",
+        "cum in pussy",
+        "cum overflow",
+        "girl on top",
+        "hetero",
+        "navel",
+        "nipples",
+        "nude",
+        "open mouth",
+        "sex",
+        "vaginal",
+        "from above",
+        "(dutch angle:1.2)",
+        "bowlegged pose",
+        "solo focus",
+        "legs up"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_land_w8.jpeg"
+    },
+    {
+      "id": "dx888_port_w1",
+      "cat": "🔞 DX888 Port",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Port W1",
+      "desc": "doggystyle · standing · messy hair",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "arm held back",
+        "bent over",
+        "blush",
+        "bouncing breasts",
+        "breasts",
+        "(completely nude:1.2)",
+        "doggystyle",
+        "holding another's wrist",
+        "open mouth",
+        "sex from behind",
+        "(solo focus:1.2)",
+        "standing sex",
+        "(dutch angle:1.2)",
+        "(nude:1.1)",
+        "clothes lift",
+        "(messy hair:1.2)"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w1.jpeg"
+    },
+    {
+      "id": "dx888_port_w2",
+      "cat": "🔞 DX888 Port",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Port W2",
+      "desc": "doggystyle · orgasm · side view",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "1boy",
+        "blurry background",
+        "blush",
+        "bottomless",
+        "bouncing breasts",
+        "breasts",
+        "clothes lift",
+        "doggystyle",
+        "female ejaculation",
+        "female orgasm",
+        "from side",
+        "(grabbing another's hair:1.2)",
+        "implied vaginal",
+        "motion blur",
+        "motion lines",
+        "open mouth",
+        "orgasm",
+        "profile",
+        "sex",
+        "sex from behind",
+        "shirt lift",
+        "smear frame",
+        "standing sex",
+        "sweat",
+        "bent over",
+        "half-closed eyes"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w2.jpeg"
+    },
+    {
+      "id": "dx888_port_w3",
+      "cat": "🔞 DX888 Port",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Port W3",
+      "desc": "doggystyle · after sex · all fours",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "(after sex:1.2)",
+        "clothed female nude male",
+        "clothed sex",
+        "clothes pull",
+        "doggystyle",
+        "mismatched pupils",
+        "nipples",
+        "nude",
+        "open mouth",
+        "penis",
+        "half-closed eyes",
+        "all fours",
+        "cum on body",
+        "heavy breathing",
+        "(erection:1.2)",
+        "ass",
+        "cum on ass"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w3.jpeg"
+    },
+    {
+      "id": "dx888_port_w4",
+      "cat": "🔞 DX888 Port",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Port W4",
+      "desc": "thigh sex · grinding · standing",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "cum",
+        "ejaculation",
+        "erection",
+        "(grinding:1.2)",
+        "solo focus",
+        "thick thighs",
+        "thigh sex",
+        "sex from behind",
+        "standing",
+        "from side",
+        "surprised"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w4.jpeg"
+    },
+    {
+      "id": "dx888_port_w5",
+      "cat": "🔞 DX888 Port",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Port W5",
+      "desc": "cowgirl · huge penis · double v",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "completely nude",
+        "cowgirl position",
+        "double v",
+        "girl on top",
+        "grinding",
+        "navel",
+        "nipples",
+        "nude",
+        "open mouth",
+        "huge penis",
+        "pussy",
+        "spread legs",
+        "straddling",
+        "v",
+        "perspective",
+        "profile",
+        "looking at viewer"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w5.jpeg"
+    },
+    {
+      "id": "dx888_port_w6",
+      "cat": "🔞 DX888 Port",
+      "gender": "female",
+      "rating": "nsfw",
+      "mode": "solo",
+      "emoji": "🎬",
+      "label": "Port W6",
+      "desc": "solo · cameltoe · squatting",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "barefoot",
+        "blush",
+        "cameltoe",
+        "embarrassed",
+        "female pubic hair",
+        "furrowed brow",
+        "leaning back",
+        "looking at viewer",
+        "open mouth",
+        "panties",
+        "pubic hair",
+        "pubic hair peek",
+        "pussy juice stain",
+        "solo",
+        "spread legs",
+        "squatting",
+        "stained panties",
+        "steam",
+        "steaming body",
+        "wide spread legs",
+        "from below",
+        "perspective",
+        "half-closed eyes",
+        "profile"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w6.jpeg"
+    },
+    {
+      "id": "dx888_port_w7",
+      "cat": "🔞 DX888 Port",
+      "gender": "group",
+      "rating": "nsfw",
+      "mode": "group",
+      "emoji": "🎬",
+      "label": "Port W7",
+      "desc": "MMF · bondage · DP · shibari",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1girl",
+        "2boys",
+        "arms behind back",
+        "bdsm",
+        "bondage",
+        "bound",
+        "bound arms",
+        "breasts",
+        "(deepthroat:1.2)",
+        "double penetration",
+        "fellatio",
+        "group sex",
+        "holding another's leg",
+        "irrumatio",
+        "mmf threesome",
+        "multiple boys",
+        "navel",
+        "nipples",
+        "nude",
+        "oral",
+        "penis",
+        "pov crotch",
+        "pov hands",
+        "pussy juice",
+        "restrained",
+        "reverse fellatio",
+        "rope",
+        "rough sex",
+        "sex",
+        "shibari",
+        "spitroast",
+        "spread legs",
+        "sweat",
+        "threesome",
+        "twitching",
+        "vaginal",
+        "(on back:1.2)",
+        "lying"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w7.jpeg"
+    },
+    {
+      "id": "dx888_port_w8",
+      "cat": "🔞 DX888 Port",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Port W8",
+      "desc": "spooning · cum · holding hands",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "breasts",
+        "completely nude",
+        "cum",
+        "cum in pussy",
+        "hetero",
+        "holding hands",
+        "nipples",
+        "nude",
+        "open mouth",
+        "penis",
+        "sex",
+        "spooning",
+        "vaginal",
+        "spread legs",
+        "leg grab",
+        "(on side)"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w8.jpeg"
+    },
+    {
+      "id": "dx888_port_w9",
+      "cat": "🔞 DX888 Port",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Port W9",
+      "desc": "cowgirl · POV · smile",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        ":d",
+        "breasts",
+        "cowgirl position",
+        "girl on top",
+        "looking at viewer",
+        "motion lines",
+        "nipples",
+        "open mouth",
+        "pov",
+        "sex",
+        "smile",
+        "straddling",
+        "sweat",
+        "penis",
+        "pussy",
+        "pussy juice"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w9.jpeg"
+    },
+    {
+      "id": "dx888_port_w10",
+      "cat": "🔞 DX888 Port",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Port W10",
+      "desc": "cowgirl · eyes closed · side",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "arm support",
+        "blush",
+        "breasts",
+        "closed eyes",
+        "cowgirl position",
+        "(from side:1.2)",
+        "girl on top",
+        "hair strand",
+        "hetero",
+        "nipples",
+        "open mouth",
+        "sex",
+        "solo focus",
+        "straddling",
+        "sweat",
+        "completely nude",
+        "looking up",
+        "clothes lift",
+        "pussy",
+        "penis",
+        "vaginal"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w10.jpeg"
+    },
+    {
+      "id": "dx888_port_w11",
+      "cat": "🔞 DX888 Port",
+      "gender": "couple",
+      "rating": "nsfw",
+      "mode": "couple",
+      "emoji": "🎬",
+      "label": "Port W11",
+      "desc": "reverse cowgirl · just the tip",
+      "chars": [
+        {
+          "gender": "female",
+          "tags": []
+        },
+        {
+          "gender": "male",
+          "tags": []
+        }
+      ],
+      "scene_tags": [
+        "1boy",
+        "1girl",
+        "ass",
+        "bouncing breasts",
+        "breasts",
+        "clothing aside",
+        "from behind",
+        "girl on top",
+        "hetero",
+        "(just the tip:1.2)",
+        "looking at viewer",
+        "looking back",
+        "nipples",
+        "penis",
+        "pussy",
+        "reverse cowgirl position",
+        "sex",
+        "solo focus",
+        "straddling",
+        "sweat",
+        "vaginal",
+        "wavy mouth",
+        "white panties",
+        "(large penis:1.2)",
+        "veiny penis",
+        "nervous",
+        "trembling",
+        "from side",
+        "(profile:0.9)"
+      ],
+      "preview_img": "data/assets/previews/dx888/dx888_port_w11.jpeg"
+    }
+  ]
+}

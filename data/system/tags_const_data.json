@@ -1,0 +1,260 @@
+{
+  "QUALITY_PRESETS": {
+    "none": "",
+    "pony_xl": "score_9, score_8_up, score_7_up, source_anime",
+    "pony_nsfw": "score_9, score_8_up, score_7_up, uncensored",
+    "pony_realistic": "score_9, score_8_up, score_7_up, source_filmmaker",
+    "pony_real_nsfw": "score_9, score_8_up, score_7_up, source_filmmaker, uncensored",
+    "pony_cartoon": "score_9, score_8_up, score_7_up, source_cartoon",
+    "pony_furry": "score_9, score_8_up, score_7_up, source_furry",
+    "anime": "masterpiece, best quality, highly detailed, anime style",
+    "realistic": "photorealistic, realistic, 8k uhd, raw photo, high quality",
+    "xl_base": "ultra-detailed, best quality, masterpiece, absurdres",
+    "illustrious": "masterpiece, best quality, very aesthetic, absurdres, newest",
+    "nai_v3": "best quality, amazing quality, very aesthetic, absurdres",
+    "flux": "high quality, detailed, sharp focus, professional",
+    "custom": ""
+  },
+  "CAMERA_PRESETS": {
+    "auto": "",
+    "full_body": "full body, full shot",
+    "upper_body": "upper body, waist up",
+    "cowboy_shot": "cowboy shot, thighs up",
+    "close_up": "close-up, head and shoulders",
+    "portrait": "portrait, bust shot, chest up",
+    "macro": "macro shot, extreme close-up, detail focus",
+    "wide_shot": "wide shot, establishing shot",
+    "eye_level": "eye level, normal angle",
+    "front_view": "front view, facing viewer",
+    "three_quarter": "three-quarter view, 3/4 angle, diagonal view",
+    "side_view": "side view, profile, from side",
+    "from_behind": "from behind, rear view, back view",
+    "from_below": "from below, low angle, worm's eye view",
+    "bird_eye": "bird's eye view, from above, high angle, top down",
+    "dutch_angle": "dutch angle, tilted camera, canted angle",
+    "over_shoulder": "over-the-shoulder shot, from behind shoulder",
+    "pov": "pov, point of view, first person view",
+    "cinematic": "cinematic angle, dynamic angle, dramatic angle",
+    "eye_contact": "looking at viewer, eye contact",
+    "looking_away": "looking away, looking to the side, averted gaze",
+    "looking_down": "looking down, downcast eyes, looking at floor",
+    "looking_up": "looking up, upward gaze",
+    "viewer_pov": "viewer pov, from viewer's perspective",
+    "mirror": "mirror, reflection, looking in mirror",
+    "selfie": "selfie, taking selfie, holding phone, camera pose",
+    "focus_face": "face focus, eye focus",
+    "focus_chest": "breast focus, chest focus",
+    "focus_ass": "ass focus, butt focus",
+    "focus_legs": "legs focus, thighs focus",
+    "focus_feet": "feet focus",
+    "focus_groin": "pussy focus, crotch focus"
+  },
+  "ANGLE_DEFAULT_FRAMING": {
+    "front_view": "full body, full shot",
+    "three_quarter": "full body, full shot",
+    "side_view": "full body, full shot",
+    "from_behind": "full body, full shot",
+    "from_below": "full body",
+    "bird_eye": "full body",
+    "eye_level": "full body",
+    "dutch_angle": "",
+    "over_shoulder": "",
+    "cinematic": "",
+    "pov": "",
+    "eye_contact": "",
+    "looking_away": "",
+    "looking_down": "",
+    "looking_up": "",
+    "viewer_pov": "",
+    "mirror": "",
+    "selfie": ""
+  },
+  "FRAMING_PRESETS": [
+    "close_up",
+    "cowboy_shot",
+    "full_body",
+    "macro",
+    "portrait",
+    "upper_body",
+    "wide_shot"
+  ],
+  "RATING_POOL": {
+    "sfw": [
+      "sfw"
+    ],
+    "ecchi": [
+      "sfw",
+      "ecchi"
+    ],
+    "nsfw": [
+      "sfw",
+      "ecchi",
+      "nsfw"
+    ]
+  },
+  "MODE_TAGS": {
+    "solo": "solo",
+    "couple": "2people, couple",
+    "group": "multiple people, group"
+  },
+  "DOMAIN_MAP": {
+    "👤 ตัวละคร": [
+      "character_appearance",
+      "character_body",
+      "character_hair",
+      "character_expression"
+    ],
+    "👔 เสื้อผ้า": [
+      "clothing_outer",
+      "clothing_inner"
+    ],
+    "🎬 ท่าทาง": [
+      "actions_general",
+      "actions_intimate"
+    ],
+    "🍆 18+": [
+      "enhancements",
+      "actions_explicit"
+    ],
+    "🎥 ฉาก": [
+      "scene_environment"
+    ],
+    "✨ พิเศษ": [
+      "special_monster",
+      "special_art"
+    ]
+  },
+  "CAT_TH": {
+    "character_appearance": "รูปร่าง",
+    "character_body": "สัดส่วน",
+    "character_hair": "ผม & ตา",
+    "character_expression": "สีหน้า",
+    "clothing_outer": "เสื้อผ้านอก",
+    "clothing_inner": "ชุดชั้นใน",
+    "actions_general": "ทั่วไป",
+    "actions_intimate": "สนิทสนม",
+    "actions_explicit": "ท่า 18+",
+    "body_details_female": "ผู้หญิง 🔞",
+    "body_details_male": "ผู้ชาย 🔞",
+    "body_details_futa": "Futa 🔞",
+    "fluids_effects": "ของเหลว / FX",
+    "enhancements": "อวัยวะ & ของเหลว",
+    "scene_environment": "สภาพแวดล้อม",
+    "special_monster": "มอนสเตอร์",
+    "special_art": "สไตล์ศิลปะ"
+  },
+  "NEG_PRESETS": {
+    "none": "",
+    "pony": "score_6, score_5, score_4, score_3, score_2, score_1, source_pony, source_western, worst quality, low quality, bad quality, normal quality, bad anatomy, bad hands, missing fingers, extra digits, fewer digits, extra limbs, missing limbs, floating limbs, disconnected limbs, extra arms, missing arms, extra legs, missing legs, fused fingers, malformed hands, ugly, deformed, disfigured, mutated, watermark, text, signature, username, artist name, blurry, out of focus, jpeg artifacts, compression artifacts",
+    "anime": "worst quality, low quality, normal quality, bad quality, bad anatomy, bad hands, missing fingers, extra fingers, extra limbs, missing limbs, floating limbs, disconnected limbs, extra arms, missing arms, extra legs, missing legs, fused fingers, long neck, ugly face, deformed face, poorly drawn face, poorly drawn hands, malformed hands, cloned face, mutated, disfigured, watermark, text, signature, username, cropped, out of frame, cut off, jpeg artifacts, blurry, grainy, low resolution",
+    "realistic": "worst quality, low quality, normal quality, bad anatomy, bad hands, extra hands, missing hands, extra limbs, missing limbs, floating limbs, disconnected limbs, extra arms, missing arms, extra legs, missing legs, ugly, deformed, disfigured, mutated, malformed, plastic skin, waxy skin, doll-like, mannequin, watermark, text, signature, username, blurry, out of focus, grainy, noisy",
+    "xl_base": "worst quality, low quality, bad quality, bad anatomy, bad hands, missing fingers, extra digits, extra limbs, missing limbs, floating limbs, disconnected limbs, extra arms, missing arms, extra legs, missing legs, mutated hands, deformed, ugly, disfigured, blurry, watermark, text, signature, logo, oversaturated, overexposed, jpeg artifacts, compression artifacts, pixelated",
+    "anatomy": "bad hands, missing fingers, extra fingers, fused fingers, extra digits, fewer digits, malformed hands, mutated hands, poorly drawn hands, clawed hands, deformed hands, extra arms, missing arms, extra legs, missing legs, floating limbs, disconnected limbs, extra limbs, bad proportions, unnatural proportions, long neck, broken neck, bad feet, extra toes, missing toes",
+    "face": "ugly face, deformed face, poorly drawn face, asymmetrical face, cross-eyed, uneven eyes, extra eyes, bad teeth, ugly teeth, crooked teeth, blurry face, cloned face, duplicate face, bad nose, bad ears, extra ears",
+    "no_weird_angle": "extreme upward angle, fisheye, extreme wide angle, wrong perspective, perspective error, tilted horizon, skewed composition, cropped head, cropped body, cut off limbs, out of frame, partial figure",
+    "no_art_style": "cartoon, anime, illustration, painting, cgi, 3d render, 3d art, render, digital art, concept art, sketch, drawing, cel shading, flat shading, line art",
+    "nsfw_quality": "score_6, score_5, score_4, score_3, score_2, score_1, bad anatomy, bad hands, missing fingers, extra digits, extra limbs, missing limbs, floating limbs, disconnected limbs, extra arms, missing arms, extra legs, missing legs, fused fingers, bad genitals, deformed genitals, extra genitals, misplaced genitals, ugly, deformed, disfigured, mutated, bad proportions, wrong body proportions, watermark, text, signature, censored bar, mosaic censoring, blurry, low quality, worst quality",
+    "solo_quality": "worst quality, low quality, bad quality, normal quality, bad anatomy, bad hands, missing fingers, extra fingers, extra digits, fewer digits, fused fingers, malformed hands, clawed hands, poorly drawn hands, extra arms, missing arms, extra legs, missing legs, floating limbs, extra limbs, disconnected limbs, bad proportions, unnatural proportions, long neck, broken neck, bad feet, bad genitals, deformed genitals, extra genitals, misplaced genitals, ugly, deformed, disfigured, mutated, watermark, text, signature, username, blurry, out of focus, jpeg artifacts, low resolution",
+    "couple_quality": "worst quality, low quality, bad quality, bad anatomy, bad hands, missing fingers, extra fingers, fused fingers, extra limbs, missing limbs, floating limbs, disconnected limbs, extra arms, missing arms, extra legs, missing legs, merged bodies, fused bodies, conjoined, body merging, cloned face, duplicate face, extra face, extra head, extra person, wrong number of people, too many people, too few people, solo, 1person, bad genitals, deformed genitals, extra genitals, misplaced genitals, fused genitals, ugly, deformed, disfigured, mutated, watermark, text, signature, blurry, out of focus, jpeg artifacts",
+    "group_quality": "worst quality, low quality, bad quality, bad anatomy, bad hands, missing fingers, extra fingers, fused fingers, extra limbs, missing limbs, floating limbs, disconnected limbs, extra arms, missing arms, extra legs, missing legs, merged bodies, fused bodies, conjoined, body merging, body overlap, cloned face, duplicate face, extra face, extra head, wrong number of people, too few people, too many people, missing person, extra person, phantom limb, disembodied limb, bad genitals, deformed genitals, extra genitals, misplaced genitals, fused genitals, ugly, deformed, disfigured, mutated, watermark, text, signature, blurry, out of focus, jpeg artifacts",
+    "nsfw_couple": "score_6, score_5, score_4, score_3, score_2, score_1, bad anatomy, bad hands, missing fingers, extra digits, fused fingers, extra limbs, missing limbs, floating limbs, disconnected limbs, extra arms, missing arms, extra legs, missing legs, merged bodies, fused bodies, body merging, cloned face, duplicate face, extra person, wrong number of people, bad genitals, deformed genitals, extra genitals, missing genitals, fused genitals, misplaced genitals, wrong genitals, ugly, deformed, disfigured, mutated, censored, mosaic censoring, bar censor, watermark, text, signature, blurry, low quality, worst quality",
+    "nsfw_group": "score_6, score_5, score_4, score_3, score_2, score_1, bad anatomy, bad hands, missing fingers, extra digits, fused fingers, extra limbs, missing limbs, floating limbs, disconnected limbs, extra arms, missing arms, extra legs, missing legs, merged bodies, fused bodies, body merging, body overlap, conjoined, cloned face, duplicate face, extra face, extra head, wrong number of people, too few people, too many people, missing person, extra person, phantom limb, disembodied limb, bad genitals, deformed genitals, extra genitals, missing genitals, fused genitals, misplaced genitals, ugly, deformed, disfigured, mutated, censored, mosaic censoring, bar censor, watermark, text, signature, blurry, low quality, worst quality",
+    "custom": ""
+  },
+  "GENDER_NEG_ADDONS": {
+    "female_softness": "muscular female, muscular woman, female muscles, defined abs, six pack, abs, abdominal muscles, washboard abs, eight pack, bodybuilder female, female bodybuilder, heavily muscular, ripped female, buff female, overmuscled, hyper muscular",
+    "male_masculine": "feminine male, femboy body, androgynous male, male with breasts, gynecomastia",
+    "male_face": "feminine face, pretty face, soft face, bishounen face, female face, girly face, delicate features, androgynous face, effeminate face, smooth face",
+    "female_face": "masculine face, manly face, male face, angular jaw, square jaw, strong jaw, rugged face, stubble, beard, mustache",
+    "solo_multi_block": "2girls, 2boys, multiple girls, multiple boys, multiple people, couple, duo, pair, extra person, extra character, extra figure, second person, background person, crowd, group",
+    "solo_multi_block_female": "2girls, 2boys, multiple girls, multiple boys, multiple people, couple, duo, pair, extra person, extra character, extra figure, second person, background person, crowd, group, extra boy, extra male, second male",
+    "solo_multi_block_male": "2girls, 2boys, multiple girls, multiple boys, multiple people, couple, duo, pair, extra person, extra character, extra figure, second person, background person, crowd, group, extra girl, extra female, second female"
+  },
+  "MODE_NEG_ADDONS": {
+    "couple_body_sep": "merged bodies, fused bodies, conjoined, body merging, body overlap, shared body, connected body, bodies touching, extra arms, extra legs, extra limbs, floating limbs, disconnected limbs, cloned face, duplicate face, extra face, extra head, wrong number of people, too many people, too few people",
+    "group_body_sep": "merged bodies, fused bodies, conjoined, body merging, body overlap, shared body, connected body, bodies melting together, extra arms, extra legs, extra limbs, floating limbs, disconnected limbs, phantom limb, disembodied limb, cloned face, duplicate face, extra face, extra head, wrong number of people, too few people, too many people, missing person, extra person",
+    "couple_body_sep_nsfw": "merged bodies, fused bodies, conjoined, body merging, body overlap, shared body, connected body, bodies touching, extra arms, extra legs, extra limbs, floating limbs, disconnected limbs, cloned face, duplicate face, extra face, extra head, wrong number of people, too many people, too few people, fused genitals, merged genitals, shared genitals, extra genitals, misplaced genitals",
+    "group_body_sep_nsfw": "merged bodies, fused bodies, conjoined, body merging, body overlap, shared body, connected body, bodies melting together, extra arms, extra legs, extra limbs, floating limbs, disconnected limbs, phantom limb, disembodied limb, cloned face, duplicate face, extra face, extra head, wrong number of people, too few people, too many people, missing person, extra person, fused genitals, merged genitals, shared genitals, extra genitals, misplaced genitals"
+  },
+  "MODE_UI_META": {
+    "solo": {
+      "label": "👤 เดี่ยว",
+      "label_short": "👤",
+      "label_en": "Solo",
+      "desc": "1 ตัวละคร — ท่า solo เท่านั้น ซ่อนท่าที่ต้องใช้ 2+ คน",
+      "desc_full": "โหมดเดี่ยว: แสดงสูตรและท่าสำหรับตัวละคร 1 คนเท่านั้น ท่าคู่และท่าหมู่ซ่อนทั้งหมด",
+      "color_bg": "#1e293b",
+      "color_fg": "#94a3b8",
+      "color_border": "#475569",
+      "action_label": "🚶 ท่าเดี่ยว",
+      "domain_action": "🎬 ท่าเดี่ยว"
+    },
+    "couple": {
+      "label": "👫 คู่",
+      "label_short": "👫",
+      "label_en": "Couple",
+      "desc": "2 ตัวละคร — ท่าคู่ทั้งหมด + ท่า solo ของแต่ละคน",
+      "desc_full": "โหมดคู่: แสดงท่าคู่ทั้งหมด (foreplay, position, finish) บวกท่า solo — ซ่อนแค่ท่าหมู่",
+      "color_bg": "#1e3a5f",
+      "color_fg": "#60a5fa",
+      "color_border": "#3b82f6",
+      "action_label": "💑 ท่าคู่",
+      "domain_action": "🎬 ท่าคู่"
+    },
+    "group": {
+      "label": "👥 กลุ่ม",
+      "label_short": "👥",
+      "label_en": "Group",
+      "desc": "3+ ตัวละคร — ทุกท่า รวม gangbang / orgy / monster",
+      "desc_full": "โหมดกลุ่ม: เปิดทุกท่าไม่มีซ่อน รวมท่าหมู่ gangbang, spitroast, orgy, monster",
+      "color_bg": "#1a2e1a",
+      "color_fg": "#4ade80",
+      "color_border": "#22c55e",
+      "action_label": "👥 ท่าหมู่",
+      "domain_action": "🎬 ท่าหมู่"
+    }
+  },
+  "DOMAIN_LABELS_BY_MODE": {
+    "solo": {
+      "🎬 ท่าทาง": "🎬 ท่าเดี่ยว",
+      "🔞 18+": "🔞 18+ เดี่ยว"
+    },
+    "couple": {
+      "🎬 ท่าทาง": "🎬 ท่าคู่",
+      "🔞 18+": "🔞 18+ คู่"
+    },
+    "group": {
+      "🎬 ท่าทาง": "🎬 ท่าหมู่",
+      "🔞 18+": "🔞 18+ หมู่"
+    }
+  },
+  "MODE_BASE_TAGS": {
+    "solo:female": "1girl, solo",
+    "solo:male": "1boy, solo",
+    "solo:futa": "1futa, solo",
+    "solo:other": "1other, solo",
+    "solo:all": null,
+    "couple:hetero": "1boy, 1girl, hetero couple",
+    "couple:female": "1boy, 1girl, hetero couple",
+    "couple:male": "1boy, 1girl, hetero couple",
+    "couple:yuri": "2girls, yuri",
+    "couple:yaoi": "2boys, yaoi",
+    "couple:futa": "1girl, 1futa, futanari",
+    "couple:futa_girl": "1girl, 1futa, futanari",
+    "couple:futa_boy": "1boy, 1futa, futanari",
+    "couple:futa_futa": "2futas, futanari",
+    "couple:all": "1boy, 1girl, hetero couple",
+    "group:hetero": "1boy, multiple girls, group sex",
+    "group:female": "multiple boys, 1girl, gangbang",
+    "group:male": "1boy, multiple girls, reverse gangbang",
+    "group:gangbang": "multiple boys, 1girl, gangbang",
+    "group:reverse": "1boy, multiple girls, reverse gangbang",
+    "group:mixed": "multiple boys and girls, orgy",
+    "group:yuri": "multiple girls, yuri, group sex",
+    "group:yaoi": "multiple boys, yaoi, group sex",
+    "group:orgy": "multiple boys and girls, orgy",
+    "group:futa": "multiple futas, 1girl, futanari",
+    "group:monster": "monster, tentacles, 1girl",
+    "group:all": "multiple boys and girls, orgy"
+  }
+}

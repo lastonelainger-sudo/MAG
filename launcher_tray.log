@@ -1,0 +1,390 @@
+2026-04-13 00:47:20.055 "ui.hideSidebarNav" is not a valid config option. If you previously had this config option set, it may have been removed.
+2026-04-13 00:47:20.112 Port 8501 is not available
+2026-04-13 00:49:28.468 "ui.hideSidebarNav" is not a valid config option. If you previously had this config option set, it may have been removed.
+2026-04-13 00:49:28.526 Port 8501 is not available
+2026-04-13 00:51:01.233 "ui.hideSidebarNav" is not a valid config option. If you previously had this config option set, it may have been removed.
+2026-04-13 00:51:01.288 Port 8501 is not available
+2026-04-13 00:57:52.966 "ui.hideSidebarNav" is not a valid config option. If you previously had this config option set, it may have been removed.
+2026-04-13 00:57:53.029 Port 8501 is not available
+2026-04-13 05:14:32.453 "ui.hideSidebarNav" is not a valid config option. If you previously had this config option set, it may have been removed.
+2026-04-13 05:14:32.524 Port 8501 is not available
+2026-04-13 05:32:58.079 "ui.hideSidebarNav" is not a valid config option. If you previously had this config option set, it may have been removed.
+2026-04-13 05:32:58.143 Port 8501 is not available
+2026-04-13 07:41:51.992 "ui.hideSidebarNav" is not a valid config option. If you previously had this config option set, it may have been removed.
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+
+07:41:54 | INFO | [persist] load(): เริ่มโหลด settings + tags state จากไฟล์
+07:41:54 | INFO | [persist] load(): เสร็จสิ้น
+07:41:54 | INFO | [MasterDB] ✅ SQLite OK: 724 tags
+2026-04-13 07:41:54.667 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+07:42:01 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+07:42:01 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+07:42:01 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+07:42:01 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+07:42:01 | INFO | [CACHE HIT] ใช้รูปเดิม: /home/zakikyo/Documents/AI_Studio_Workspace/outputs/AI_Studio_7366452868_1776032102_00001_.png
+07:42:01 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 07:42:01.311 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+07:42:02 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+07:42:02 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+07:42:02 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+07:42:02 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+07:42:02 | INFO | [CACHE HIT] ใช้รูปเดิม: /home/zakikyo/Documents/AI_Studio_Workspace/outputs/AI_Studio_7366452868_1776032102_00001_.png
+07:42:02 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 07:42:02.561 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+07:42:12 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+07:42:12 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+2026-04-13 07:42:12.377 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+07:42:15 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+07:42:15 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+07:42:15 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+07:42:15 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+07:42:15 | INFO | 💾 Checkpoint: 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors' → 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors'
+07:42:15 | INFO | [WorkflowBuilder v4.0] ✅ Workflow built | model=สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors | loras=[] | seed=7366452868 | 512x768 | steps=25 cfg=7.0
+07:42:15 | INFO | 🚀 Job queued: f74b8d0b-66b7-4151-83cf-83a014bfca26
+07:42:15 | INFO | 🔌 Progress watcher started for f74b8d0b
+07:43:09 | INFO | 💾 Saved: AI_Studio_7366452868_1776040935_00001_.png
+07:43:09 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 07:43:10.721 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 07:43:14.915 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 07:43:15.383 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 07:43:15.647 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 07:43:15.838 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 07:43:17.975 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 07:43:17.976 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+07:59:49 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+07:59:49 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+07:59:49 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+07:59:49 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+07:59:49 | INFO | 💾 Checkpoint: 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors' → 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors'
+07:59:49 | INFO | [WorkflowBuilder v4.0] ✅ Workflow built | model=สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors | loras=[] | seed=7366452868 | 512x768 | steps=25 cfg=7.0
+07:59:49 | INFO | 🚀 Job queued: e78cd50c-08a2-423d-9407-4e8cd48f8ec4
+07:59:49 | INFO | 🔌 Progress watcher started for e78cd50c
+07:59:50 | INFO | 💾 Saved: AI_Studio_7366452868_1776041989_00001_.png
+07:59:50 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 07:59:51.588 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 07:59:55.161 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 07:59:55.162 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+08:00:26 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:26 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:32 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:32 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:35 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:35 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:38 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+08:00:38 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:38 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:38 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+08:00:38 | INFO | 💾 Checkpoint: 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors' → 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors'
+08:00:38 | INFO | [WorkflowBuilder v4.0] ✅ Workflow built | model=สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors | loras=[] | seed=7366452868 | 512x768 | steps=25 cfg=7.0
+08:00:38 | INFO | 🚀 Job queued: cea1e98c-3978-4e89-b5e4-71c37036c686
+08:00:38 | INFO | 🔌 Progress watcher started for cea1e98c
+08:00:51 | INFO | [persist] load(): เริ่มโหลด settings + tags state จากไฟล์
+08:00:51 | INFO | [persist] load(): เสร็จสิ้น
+2026-04-13 08:00:51.196 The widget with key "pony_input" was created with a default value but also had its value set via the Session State API.
+Stack (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 379, in _run_script_thread
+    self._run_script(request.rerun_data)
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 705, in _run_script
+    ) = exec_func_with_error_handling(code_to_exec, ctx)
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/runtime/scriptrunner/exec_code.py", line 129, in exec_func_with_error_handling
+    result = func()
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 687, in code_to_exec
+    _mpa_v1(self._main_script_path)
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 166, in _mpa_v1
+    page.run()
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/navigation/page.py", line 490, in run
+    exec(code, module.__dict__)  # noqa: S102
+  File "/home/zakikyo/projects/โปรแกรม/MAG/pages/04_Settings.py", line 43, in <module>
+    _render_gen()
+  File "/home/zakikyo/projects/โปรแกรม/MAG/pages/settings/tab_generation.py", line 188, in render
+    st.toggle("🦄 Pony Mode",    value=st.session_state.get("enable_pony_mode", False),  key="pony_input",         on_change=auto_save, help="เปิด/ปิด Pony Mode — ปรับ quality tags สำหรับโมเดล Pony XL\n\n✅ เปิด → ใช้ score_9, score_8_up ใน prompt\n❌ ปิด → ใช้ quality tags ตามที่ตั้งค่าไว้ใน TAB สไตล์ภาพ")
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/runtime/metrics_util.py", line 563, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/elements/widgets/checkbox.py", line 355, in toggle
+    return self._checkbox(
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/elements/widgets/checkbox.py", line 390, in _checkbox
+    check_widget_policies(
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/elements/lib/policies.py", line 180, in check_widget_policies
+    check_session_state_rules(
+  File "/home/zakikyo/.local/share/ai_studio_venv/lib/python3.12/site-packages/streamlit/elements/lib/policies.py", line 91, in check_session_state_rules
+    _LOGGER.warning(
+08:00:51 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:51 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:00:52 | INFO | [persist] load(): เริ่มโหลด settings + tags state จากไฟล์
+08:00:52 | INFO | [persist] load(): เสร็จสิ้น
+08:01:34 | INFO | 💾 Saved: AI_Studio_7366452868_1776042038_00001_.png
+08:01:34 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 08:01:34.952 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:02:31.452 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:02:31.453 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-04-13 08:03:50.297 "ui.hideSidebarNav" is not a valid config option. If you previously had this config option set, it may have been removed.
+2026-04-13 08:03:50.361 Port 8501 is not available
+08:03:51 | INFO | [persist] load(): เริ่มโหลด settings + tags state จากไฟล์
+08:03:51 | INFO | [persist] load(): เสร็จสิ้น
+08:03:56 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:03:56 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:03:58 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+08:03:58 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:03:58 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:03:58 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+08:03:58 | INFO | 💾 Checkpoint: 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors' → 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors'
+08:03:58 | INFO | [WorkflowBuilder v4.0] ✅ Workflow built | model=สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors | loras=[] | seed=7366452868 | 512x768 | steps=25 cfg=7.0
+08:03:58 | INFO | 🚀 Job queued: f8db7ae0-3501-4ace-b6eb-ffbf87982987
+08:03:58 | INFO | 🔌 Progress watcher started for f8db7ae0
+08:04:06 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:06 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:07 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:07 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:08 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:08 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:09 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:09 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:10 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:10 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:11 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:11 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:12 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:12 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:18 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:18 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:21 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:21 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:22 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:22 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:04:56 | INFO | 💾 Saved: AI_Studio_7366452868_1776042238_00001_.png
+08:04:56 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 08:04:57.672 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:05:12.111 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:05:12.113 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+08:05:29 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:05:29 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+2026-04-13 08:05:29.686 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:05:29.687 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+08:05:32 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:05:32 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+2026-04-13 08:05:32.242 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:05:32.243 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+08:05:38 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:05:38 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:05:41 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:05:41 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+2026-04-13 08:05:41.837 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:05:41.839 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-04-13 08:05:45.914 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:05:45.915 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+08:05:49 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+08:05:49 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:05:49 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:05:49 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+08:05:49 | INFO | 💾 Checkpoint: 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors' → 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors'
+08:05:49 | INFO | [WorkflowBuilder v4.0] ✅ Workflow built | model=สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors | loras=[] | seed=7366452868 | 512x768 | steps=25 cfg=7.0
+08:05:49 | INFO | 🚀 Job queued: b6b542d7-a327-485f-a4b2-f59f7011c0d2
+08:05:49 | INFO | 🔌 Progress watcher started for b6b542d7
+08:06:48 | INFO | 💾 Saved: AI_Studio_7366452868_1776042349_00001_.png
+08:06:48 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 08:06:49.869 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:06:49.871 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-04-13 08:07:19.884 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:07:19.886 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-04-13 08:07:20.694 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:07:20.696 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-04-13 08:07:33.371 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+08:07:39 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:07:39 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:07:41 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+08:07:41 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:07:41 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:07:41 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+08:07:41 | INFO | 💾 Checkpoint: 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors' → 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors'
+08:07:41 | INFO | [WorkflowBuilder v4.0] ✅ Workflow built | model=สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors | loras=[] | seed=7366452868 | 512x768 | steps=25 cfg=7.0
+08:07:41 | INFO | 🚀 Job queued: 41377a38-10c1-4e71-b8e6-1c25294f8442
+08:07:41 | INFO | 🔌 Progress watcher started for 41377a38
+08:08:40 | INFO | 💾 Saved: AI_Studio_7366452868_1776042461_00001_.png
+08:08:40 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 08:08:41.346 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+08:22:11 | INFO | [persist] load(): เริ่มโหลด settings + tags state จากไฟล์
+08:22:11 | INFO | [persist] load(): เสร็จสิ้น
+2026-04-13 08:22:11.961 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+08:23:19 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:23:19 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+2026-04-13 08:23:19.500 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+08:23:20 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:23:20 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+2026-04-13 08:23:20.118 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+08:23:22 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:23:22 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+2026-04-13 08:23:22.838 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+08:23:27 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+08:23:27 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:23:27 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:23:27 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+08:23:27 | INFO | 💾 Checkpoint: 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors' → 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors'
+08:23:27 | INFO | [WorkflowBuilder v4.0] ✅ Workflow built | model=สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors | loras=[] | seed=7366452868 | 512x768 | steps=25 cfg=7.0
+08:23:27 | INFO | 🚀 Job queued: abd514a0-8162-4f61-b714-ae29eee56645
+08:23:27 | INFO | 🔌 Progress watcher started for abd514a0
+08:24:24 | INFO | 💾 Saved: AI_Studio_7366452868_1776043407_00001_.png
+08:24:24 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 08:24:25.068 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:24:32.974 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:24:32.975 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-04-13 08:24:40.410 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+2026-04-13 08:24:40.411 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-04-13 08:24:45.357 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+08:27:03 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+08:27:03 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:27:03 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:27:03 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+08:27:03 | INFO | 💾 Checkpoint: 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors' → 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors'
+08:27:03 | INFO | [WorkflowBuilder v4.0] ✅ Workflow built | model=สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors | loras=[] | seed=7366452868 | 512x768 | steps=25 cfg=7.0
+08:27:03 | INFO | 🚀 Job queued: b326ebf4-69ec-4fb7-b47a-7ec9017c1a51
+08:27:03 | INFO | 🔌 Progress watcher started for b326ebf4
+08:27:04 | INFO | 💾 Saved: AI_Studio_7366452868_1776043623_00001_.png
+08:27:04 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 08:27:05.531 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+08:27:12 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:27:12 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+2026-04-13 08:27:12.783 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
+08:27:15 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+08:27:15 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:27:15 | INFO | [persist] save_tags_state(): บันทึกสำเร็จ
+08:27:15 | WARNING | ⚠️ ไม่พบ Template: config/workflow_template.json -> ใช้ Default Workflow
+08:27:15 | INFO | 💾 Checkpoint: 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors' → 'สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors'
+08:27:15 | INFO | [WorkflowBuilder v4.0] ✅ Workflow built | model=สายอนิเมะ (Anime) 👉 PonyV6_XL.safetensors | loras=[] | seed=7366452868 | 512x768 | steps=25 cfg=7.0
+08:27:15 | INFO | 🚀 Job queued: d8dd10a7-8476-4a6e-bae2-182b3643fce9
+08:27:15 | INFO | 🔌 Progress watcher started for d8dd10a7
+08:28:10 | INFO | 💾 Saved: AI_Studio_7366452868_1776043635_00001_.png
+08:28:10 | INFO | [persist] save_settings(): บันทึกสำเร็จ
+2026-04-13 08:28:10.962 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.

@@ -1,0 +1,2606 @@
+{
+  "_meta": {
+    "version": "2.0",
+    "description": "Archetype Presets สำหรับ Workspace SuperPro — แยก 3 ชั้น: ตัวละคร | ฉาก | ส่วนเสริมร่างกาย",
+    "tiers": [
+      "character_templates",
+      "scene_presets",
+      "body_addons"
+    ],
+    "updated": "2026-02-20"
+  },
+  "character_templates": {
+    "_sections": [
+      "⚖️ Character Balance",
+      "💼 อาชีพ / บทบาท",
+      "👗 ชุด / สไตล์",
+      "🧙 แฟนตาซี / เวทมนตร์",
+      "⚔️ แอ็คชั่น / ผจญภัย",
+      "🐾 สัตว์-คน (Kemonomimi)",
+      "🚹 ผู้ชาย SFW",
+      "🟡 ยั่วยวน / โชว์",
+      "😈 แฟนตาซีมืด",
+      "👾 มอนสเตอร์",
+      "🔞🚹 ผู้ชาย 18+",
+      "🌏 เชื้อชาติ"
+    ],
+    "entries": [
+      {
+        "id": "cb_01",
+        "label": "👩 Solo Female (Clean)",
+        "gender": "female",
+        "rating": "mixed",
+        "section": "⚖️ Character Balance",
+        "tags": [
+          "1girl",
+          "solo",
+          "full body",
+          "beautiful face, pretty face, attractive",
+          "perfect body, slim figure"
+        ],
+        "description": "หญิงคนเดียว ภาพสะอาด ไม่ซับซ้อน"
+      },
+      {
+        "id": "cb_02",
+        "label": "👩🧍 Female Focus + Male BG",
+        "gender": "female",
+        "rating": "mixed",
+        "section": "⚖️ Character Balance",
+        "tags": [
+          "1girl",
+          "(1boy:0.7)",
+          "girl focus",
+          "boy in background",
+          "beautiful face, pretty face, attractive"
+        ],
+        "description": "เน้นหญิงเป็นหลัก ชายอยู่พื้นหลัง"
+      },
+      {
+        "id": "cb_03",
+        "label": "💑 Balanced Couple",
+        "gender": "all",
+        "rating": "mixed",
+        "section": "⚖️ Character Balance",
+        "tags": [
+          "1girl",
+          "1boy",
+          "couple",
+          "hetero",
+          "beautiful female, handsome male"
+        ],
+        "description": "คู่รัก สมดุล ไม่เน้นฝ่ายใดฝ่ายหนึ่ง"
+      },
+      {
+        "id": "cb_04",
+        "label": "🧍👩 Male Focus + Female BG",
+        "gender": "male",
+        "rating": "mixed",
+        "section": "⚖️ Character Balance",
+        "tags": [
+          "1boy",
+          "(1girl:0.7)",
+          "boy focus",
+          "girl in background",
+          "handsome, attractive male"
+        ],
+        "description": "เน้นชายเป็นหลัก หญิงอยู่พื้นหลัง"
+      },
+      {
+        "id": "ct_f_01",
+        "label": "👩‍🎓 นักเรียน",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "💼 อาชีพ / บทบาท",
+        "tags": [
+          "school uniform",
+          "pleated skirt",
+          "white knee socks, knee high socks",
+          "young adult",
+          "beautiful face, pretty face",
+          "slim figure, petite"
+        ]
+      },
+      {
+        "id": "ct_f_02",
+        "label": "🎓 อาจารย์สาว",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "💼 อาชีพ / บทบาท",
+        "tags": [
+          "office lady",
+          "mature woman",
+          "professional",
+          "beautiful face, attractive, mature beauty"
+        ]
+      },
+      {
+        "id": "ct_f_03",
+        "label": "👩‍⚕️ พยาบาล",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "💼 อาชีพ / บทบาท",
+        "tags": [
+          "nurse outfit",
+          "white uniform",
+          "stockings",
+          "beautiful face, pretty face",
+          "slender figure"
+        ]
+      },
+      {
+        "id": "ct_f_04",
+        "label": "👩‍💼 สาวออฟฟิศ",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "💼 อาชีพ / บทบาท",
+        "tags": [
+          "office lady",
+          "high heels, stilettos",
+          "professional",
+          "makeup",
+          "beautiful face, attractive woman"
+        ]
+      },
+      {
+        "id": "ct_f_05",
+        "label": "🧹 เมดสาว",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "💼 อาชีพ / บทบาท",
+        "tags": [
+          "maid outfit",
+          "frills",
+          "headdress",
+          "stockings",
+          "gloves",
+          "cute face, adorable expression",
+          "beautiful"
+        ]
+      },
+      {
+        "id": "ct_f_06",
+        "label": "🎤 ไอดอล",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "💼 อาชีพ / บทบาท",
+        "tags": [
+          "idol costume, stage outfit, performer costume",
+          "multicolored hair, rainbow hair, dyed hair",
+          "microphone, singing, stage performer",
+          "sparkle, glitter, shiny",
+          "cute",
+          "stage lights, spotlight",
+          "beautiful face, attractive"
+        ]
+      },
+      {
+        "id": "ct_f_07",
+        "label": "✈️ แอร์โฮสเตส",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "💼 อาชีพ / บทบาท",
+        "tags": [
+          "flight attendant outfit, airline uniform",
+          "women's suit",
+          "scarf",
+          "high heels, stilettos",
+          "professional makeup",
+          "beautiful face, attractive, elegant appearance"
+        ]
+      },
+      {
+        "id": "ct_f_08",
+        "label": "👮 ตำรวจหญิง",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "💼 อาชีพ / บทบาท",
+        "tags": [
+          "police uniform",
+          "cap",
+          "authoritative, commanding presence",
+          "confident",
+          "beautiful face, strong attractive woman"
+        ]
+      },
+      {
+        "id": "ct_f_16",
+        "label": "🧙‍♀️ แม่มด",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🧙 แฟนตาซี",
+        "tags": [
+          "witch",
+          "black robe, dark wizard robe, mage robe",
+          "magic wand, wand, spell casting",
+          "spellbook, grimoire, magical book",
+          "occult markings, dark runes",
+          "glowing",
+          "beautiful face, mysterious beauty, enchanting"
+        ]
+      },
+      {
+        "id": "ct_f_17",
+        "label": "🧝‍♀️ เอลฟ์",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🧙 แฟนตาซี",
+        "tags": [
+          "elf",
+          "forest, trees, nature background",
+          "nature magic, plant magic, earth magic",
+          "silver hair",
+          "leaf armor, nature armor, plant armor",
+          "elegant"
+        ]
+      },
+      {
+        "id": "ct_f_18",
+        "label": "⛩️ มิโกะ",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🧙 แฟนตาซี",
+        "tags": [
+          "miko, shrine maiden outfit, hakama, white haori",
+          "detached sleeves, arm warmers",
+          "shinto shrine, japanese shrine",
+          "traditional japanese, wa lolita, wafuku",
+          "spiritual, ethereal, divine light",
+          "bow",
+          "beautiful face, graceful, pure beauty"
+        ]
+      },
+      {
+        "id": "ct_f_19",
+        "label": "🧜 นางเงือก",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🧙 แฟนตาซี",
+        "tags": [
+          "mermaid",
+          "scales",
+          "ocean",
+          "coral, ocean floor, sea life",
+          "very long hair, floor length hair, rapunzel hair",
+          "iridescent, rainbow sheen",
+          "beautiful face, ethereal beauty, otherworldly"
+        ]
+      },
+      {
+        "id": "ct_f_20",
+        "label": "🧚 นางฟ้า",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🧙 แฟนตาซี",
+        "tags": [
+          "fairy",
+          "insect wings, fairy wings, dragonfly",
+          "tiny",
+          "glowing aura, energy aura, power glow",
+          "magical",
+          "nature",
+          "flower field, floral background",
+          "beautiful face, cute, delicate features"
+        ]
+      },
+      {
+        "id": "ct_f_21",
+        "label": "⚔️ นักรบสาว",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "⚔️ แอ็คชั่น",
+        "tags": [
+          "female warrior, woman fighter",
+          "battle armor",
+          "sword, blade, katana",
+          "determined, focused, resolute",
+          "fighting stance, battle pose, combat ready",
+          "cape, cloak",
+          "fierce",
+          "beautiful face, strong attractive woman, warrior beauty"
+        ]
+      },
+      {
+        "id": "ct_f_22",
+        "label": "🥷 นินจาสาว",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "⚔️ แอ็คชั่น",
+        "tags": [
+          "kunoichi, female ninja",
+          "black bodysuit, latex suit, tight black outfit",
+          "kunai",
+          "headband",
+          "stealthy, sneaking, hidden",
+          "night, nighttime, after dark",
+          "katana, japanese sword",
+          "beautiful face, athletic figure"
+        ]
+      },
+      {
+        "id": "ct_f_23",
+        "label": "🏴‍☠️ โจรสลัดสาว",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "⚔️ แอ็คชั่น",
+        "tags": [
+          "pirate, female pirate, swashbuckler",
+          "pirate hat, tricorn, captain hat",
+          "boots, knee high boots",
+          "ocean",
+          "cutlass, pirate sword",
+          "smirk, confident smile, cocky expression",
+          "beautiful face, wild beauty, attractive"
+        ]
+      },
+      {
+        "id": "ct_f_24",
+        "label": "🚀 สาวไซไฟ",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "⚔️ แอ็คชั่น",
+        "tags": [
+          "sci-fi outfit, space suit, cyber suit",
+          "cyberpunk",
+          "futuristic city, cyberpunk city",
+          "visor, futuristic visor, face shield",
+          "energy weapon, laser weapon, sci-fi weapon",
+          "sleek",
+          "beautiful face, futuristic beauty"
+        ]
+      },
+      {
+        "id": "ct_n_01",
+        "label": "🐱 สาวแมว",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🐾 สาวสัตว์ (Kemonomimi)",
+        "tags": [
+          "cat ears",
+          "paw gloves, cat paws, animal hands",
+          "playful",
+          "cute face, adorable expression"
+        ]
+      },
+      {
+        "id": "ct_n_02",
+        "label": "🦊 สาวจิ้งจอก",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🐾 สาวสัตว์ (Kemonomimi)",
+        "tags": [
+          "fox ears",
+          "multiple tails, fox tails, kitsune tails",
+          "japanese mythology, yokai, shinto",
+          "sly smile, scheming expression, cunning look",
+          "golden eyes",
+          "beautiful face, exotic beauty"
+        ]
+      },
+      {
+        "id": "ct_n_03",
+        "label": "🐰 สาวกระต่าย",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🐾 สาวสัตว์ (Kemonomimi)",
+        "tags": [
+          "bunny ears",
+          "fluffy tail, fox tail, animal tail",
+          "white fur, fur trim, fur detail",
+          "innocent",
+          "soft colors",
+          "long elf ears, large pointed ears",
+          "cute face, adorable, beautiful"
+        ]
+      },
+      {
+        "id": "ct_n_04",
+        "label": "🐺 สาวหมาป่า",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🐾 สาวสัตว์ (Kemonomimi)",
+        "tags": [
+          "wolf ears",
+          "wild eyes, feral look, predatory gaze",
+          "wild",
+          "fur collar, furry collar",
+          "grey fur, fur trim",
+          "beautiful face, fierce beauty"
+        ]
+      },
+      {
+        "id": "ct_m_01",
+        "label": "👔 ชายสูท",
+        "gender": "male",
+        "rating": "sfw",
+        "section": "🚹 ผู้ชาย (ทั่วไป)",
+        "tags": [
+          "business suit",
+          "dress shirt",
+          "formal",
+          "handsome",
+          "confident",
+          "office"
+        ]
+      },
+      {
+        "id": "ct_m_02",
+        "label": "🏋️ ชายกล้าม",
+        "gender": "male",
+        "rating": "sfw",
+        "section": "🚹 ผู้ชาย (ทั่วไป)",
+        "tags": [
+          "muscular, ripped, bodybuilder",
+          "gym clothes",
+          "slightly toned, fit, athletic",
+          "short hair",
+          "handsome face, attractive male, chiseled jawline"
+        ]
+      },
+      {
+        "id": "ct_m_03",
+        "label": "⚔️ นักรบชาย",
+        "gender": "male",
+        "rating": "sfw",
+        "section": "🚹 ผู้ชาย (ทั่วไป)",
+        "tags": [
+          "male warrior, man fighter",
+          "battle armor",
+          "broadsword, large sword, heavy blade",
+          "fighting stance, battle pose, combat ready",
+          "scar",
+          "determined expression, resolute look",
+          "cape, cloak",
+          "handsome, rugged handsome, masculine beauty"
+        ]
+      },
+      {
+        "id": "ct_m_04",
+        "label": "👑 เจ้าชาย",
+        "gender": "male",
+        "rating": "sfw",
+        "section": "🚹 ผู้ชาย (ทั่วไป)",
+        "tags": [
+          "prince",
+          "royal dress, regal attire, noble clothes",
+          "crown, royal crown, tiara",
+          "elegant male",
+          "handsome",
+          "gold trim, golden details",
+          "noble bearing, aristocratic look"
+        ]
+      },
+      {
+        "id": "ct_m_05",
+        "label": "🧙‍♂️ พ่อมด",
+        "gender": "male",
+        "rating": "sfw",
+        "section": "🚹 ผู้ชาย (ทั่วไป)",
+        "tags": [
+          "wizard, mage, sorcerer",
+          "robe",
+          "magic staff, wizard staff, wand",
+          "beard, long beard, facial hair",
+          "fantasy",
+          "magical symbols, arcane runes, mystical markings",
+          "wise look, sage expression",
+          "dignified handsome, wise and attractive"
+        ]
+      },
+      {
+        "id": "ct_m_06",
+        "label": "🥷 นินจาชาย",
+        "gender": "male",
+        "rating": "sfw",
+        "section": "🚹 ผู้ชาย (ทั่วไป)",
+        "tags": [
+          "ninja outfit, dark bodysuit, kunai, masked",
+          "dark outfit",
+          "face mask",
+          "katana, japanese sword",
+          "stealthy, sneaking, hidden",
+          "night scene, nighttime background",
+          "dynamic pose, action pose",
+          "handsome face, attractive male"
+        ]
+      },
+      {
+        "id": "ct_f_30",
+        "label": "🔞😈 ซัคคิวบัส",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "succubus",
+          "horns",
+          "bat wings",
+          "spade tail, demon tail, devil tail",
+          "revealing leotard, cut leotard",
+          "dark aura, evil energy, sinister glow",
+          "dominatrix, femdom outfit",
+          "demonically beautiful, dark beauty"
+        ]
+      },
+      {
+        "id": "ct_f_31",
+        "label": "🔞🧛 แวมไพร์หญิง",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "female vampire, vampire woman",
+          "fangs",
+          "pale skin",
+          "gothic dress, dark lace gown",
+          "bat wings",
+          "red eyes, crimson eyes, glowing red eyes",
+          "aristocratic, refined, noble expression",
+          "night, nighttime, after dark",
+          "beautiful face, pale ethereal beauty"
+        ]
+      },
+      {
+        "id": "ct_f_32",
+        "label": "🔞🌑 เอลฟ์มืด",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "dark elf, drow, dark skinned elf",
+          "dark skin",
+          "white hair",
+          "red eyes",
+          "revealing armor, fantasy armor female",
+          "dominant pose, commanding stance",
+          "beautifully evil, dark beauty"
+        ]
+      },
+      {
+        "id": "ct_f_33",
+        "label": "🔞🔥 เทพธิดาเพลิง",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "fire goddess, flame deity",
+          "fiery hair, flame colored hair, red orange gradient hair",
+          "fire aura, burning aura, flame energy",
+          "divine armor, revealing holy armor",
+          "fierce expression",
+          "volcanic, lava, fire background",
+          "glowing",
+          "beautiful face, divine beauty, goddess-like"
+        ]
+      },
+      {
+        "id": "ct_f_34",
+        "label": "🔞🌙 ราชินีแห่งคืน",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "night queen, dark queen",
+          "dark crown, evil crown, villain tiara",
+          "moonlight, night, lunar light",
+          "revealing dress, low cut gown",
+          "mysterious expression, enigmatic look",
+          "nocturnal creature, night being",
+          "commanding expression, authoritative",
+          "beautiful face, dark beauty, alluring"
+        ]
+      },
+      {
+        "id": "ct_f_35",
+        "label": "🔞🦠 สาวสไลม์",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "slime girl",
+          "translucent, see-through body",
+          "nude, body outline visible",
+          "magical being, fantasy creature",
+          "beautiful face, otherworldly beauty"
+        ]
+      },
+      {
+        "id": "ct_f_36",
+        "label": "🔞🐍 ลาเมีย",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "lamia",
+          "topless",
+          "monster girl, creature girl",
+          "coiling, wrapping around",
+          "beautiful face, exotic beauty"
+        ]
+      },
+      {
+        "id": "ct_f_37",
+        "label": "🔞🕷️ สาวแมงมุม",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "arachne",
+          "human upper body, torso",
+          "multiple eyes, extra eyes, spider eyes",
+          "silk, silken, smooth silk",
+          "monster girl, creature girl",
+          "beautiful face, mysterious beauty"
+        ]
+      },
+      {
+        "id": "ct_f_38",
+        "label": "🔞🐲 สาวมังกร",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "dragon girl",
+          "dragon scales, reptile scales",
+          "powerful",
+          "treasure, dragon hoard",
+          "beautiful face, fierce beauty, dragon beauty"
+        ]
+      },
+      {
+        "id": "ct_f_39",
+        "label": "🔞🌊 มอนสเตอร์ทะเล",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 แฟนตาซี / มอนสเตอร์",
+        "tags": [
+          "sea creature, ocean monster",
+          "tentacles",
+          "aquatic",
+          "wet",
+          "bioluminescent, glowing body, luminous",
+          "monster girl, creature girl",
+          "beautiful face, bioluminescent beauty"
+        ]
+      },
+      {
+        "id": "ct_m_07",
+        "label": "🔞💪 นักรบชาย 18+",
+        "gender": "male",
+        "rating": "nsfw",
+        "section": "🔞🚹 ผู้ชาย (18+)",
+        "tags": [
+          "muscular, ripped, bodybuilder",
+          "shirtless",
+          "battle scars",
+          "dominant, assertive, in control",
+          "intense gaze",
+          "armor removed",
+          "powerful",
+          "handsome, rugged handsome, chiseled jawline"
+        ]
+      },
+      {
+        "id": "ct_m_08",
+        "label": "🔞😈 ปีศาจชาย",
+        "gender": "male",
+        "rating": "nsfw",
+        "section": "🔞🚹 ผู้ชาย (18+)",
+        "tags": [
+          "demon male",
+          "dark skin",
+          "muscular",
+          "dominant, commanding look, intense gaze",
+          "evil smile",
+          "dark aura, evil energy, sinister glow",
+          "handsome, darkly attractive, sinister handsome"
+        ]
+      },
+      {
+        "id": "ct_m_09",
+        "label": "🔞🧛 แวมไพร์ชาย",
+        "gender": "male",
+        "rating": "nsfw",
+        "section": "🔞🚹 ผู้ชาย (18+)",
+        "tags": [
+          "male vampire, vampire man",
+          "pale skin",
+          "fangs",
+          "gothic suit unbuttoned",
+          "elegantly dominant, refined dominance",
+          "red eyes"
+        ]
+      },
+      {
+        "id": "ct_m_10",
+        "label": "🔞👑 จอมมาร",
+        "gender": "male",
+        "rating": "nsfw",
+        "section": "🔞🚹 ผู้ชาย (18+)",
+        "tags": [
+          "dark lord, villain, evil ruler",
+          "black armor",
+          "powerful aura, commanding presence",
+          "cape, cloak",
+          "powerful",
+          "throne",
+          "imposingly handsome, dark attractive, villain beauty"
+        ]
+      },
+      {
+        "id": "ct_eth_01",
+        "label": "🇹🇭 ไทย / อาเซียน",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Thai, Southeast Asian look, Thai features"
+        ]
+      },
+      {
+        "id": "ct_eth_02",
+        "label": "🇨🇳 จีน",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Chinese, East Asian look, Chinese features"
+        ]
+      },
+      {
+        "id": "ct_eth_03",
+        "label": "🇯🇵 ญี่ปุ่น",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Japanese, East Asian look, Japanese features"
+        ]
+      },
+      {
+        "id": "ct_eth_04",
+        "label": "🇰🇷 เกาหลี",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Korean, East Asian look, Korean features, kpop style"
+        ]
+      },
+      {
+        "id": "ct_eth_05",
+        "label": "🇺🇸 ฝรั่ง / คอเคเซียน",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Caucasian, Western look, European features, white"
+        ]
+      },
+      {
+        "id": "ct_eth_06",
+        "label": "🇮🇳 อินเดีย",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Indian, South Asian look, Indian features"
+        ]
+      },
+      {
+        "id": "ct_eth_07",
+        "label": "🌙 อาหรับ",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Arab, Middle Eastern look, Arab features"
+        ]
+      },
+      {
+        "id": "ct_eth_08",
+        "label": "🌍 แอฟริกัน",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "African, Black, dark skin, African features"
+        ]
+      },
+      {
+        "id": "ct_eth_09",
+        "label": "🌶️ ลาติน",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Latina, Hispanic, Latin American features"
+        ]
+      },
+      {
+        "id": "ct_eth_10",
+        "label": "🌏 ผสมเอเชีย-ฝรั่ง",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Mixed Asian-Caucasian, half Asian half white, eurasian"
+        ]
+      },
+      {
+        "id": "ct_eth_11",
+        "label": "🌐 ผสมไทย-จีน",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "Mixed Thai-Chinese, half Thai half Chinese, mixed Asian"
+        ]
+      },
+      {
+        "id": "ct_eth_12",
+        "label": "🌏 เอเชียตะวันออก",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🌏 เชื้อชาติ",
+        "tags": [
+          "East Asian, Asian features, east asian face"
+        ]
+      }
+    ]
+  },
+  "scene_presets": {
+    "_sections": [
+      "🌸 Solo SFW",
+      "🟡 Solo Ecchi",
+      "🔞 Solo NSFW",
+      "👫 คู่รัก (Couple)",
+      "👥 กลุ่ม (Group)",
+      "📍 สถานที่ / ฉาก",
+      "⛓️ Power Dynamic"
+    ],
+    "entries": [
+      {
+        "id": "sc_s_01",
+        "label": "🌸 นั่งพักผ่อน",
+        "mode": "solo",
+        "rating": "sfw",
+        "section": "🌸 เดี่ยว (ปลอดภัย)",
+        "tags": [
+          "sitting",
+          "relaxed pose, casual stance, at ease",
+          "gentle smile, soft expression, warm smile",
+          "natural light, outdoor lighting, sunlight",
+          "peaceful expression, serene, calm expression"
+        ]
+      },
+      {
+        "id": "sc_s_02",
+        "label": "🌸 ยืนโพส",
+        "mode": "solo",
+        "rating": "sfw",
+        "section": "🌸 เดี่ยว (ปลอดภัย)",
+        "tags": [
+          "standing",
+          "full body",
+          "confident stance, power pose, assertive stand",
+          "facing viewer, front facing, looking at camera",
+          "simple background, plain background, clean bg"
+        ]
+      },
+      {
+        "id": "sc_s_03",
+        "label": "🌸 มองออกหน้าต่าง",
+        "mode": "solo",
+        "rating": "sfw",
+        "section": "🌸 เดี่ยว (ปลอดภัย)",
+        "tags": [
+          "bokeh",
+          "window view, looking outside, window background",
+          "thoughtful expression, contemplative, pensive",
+          "side view, profile view, side angle",
+          "soft lighting, gentle light, warm light"
+        ]
+      },
+      {
+        "id": "sc_s_04",
+        "label": "🌸 ใต้ดอกซากุระ",
+        "mode": "solo",
+        "rating": "sfw",
+        "section": "🌸 เดี่ยว (ปลอดภัย)",
+        "tags": [
+          "cherry blossoms",
+          "flower petals, falling petals, sakura petals",
+          "facing viewer, front facing, looking at camera",
+          "dreamy expression, soft gaze, romantic look",
+          "peaceful expression, serene, calm expression"
+        ]
+      },
+      {
+        "id": "sc_s_05",
+        "label": "🌸 อ่านหนังสือ",
+        "mode": "solo",
+        "rating": "sfw",
+        "section": "🌸 เดี่ยว (ปลอดภัย)",
+        "tags": [
+          "sitting",
+          "soft lighting",
+          "cozy",
+          "reading, holding book, with book",
+          "library, bookshelves, book room",
+          "focused, concentrated, intense gaze"
+        ]
+      },
+      {
+        "id": "sc_e_01",
+        "label": "🟡 ชุดชั้นในห้องนอน",
+        "mode": "solo",
+        "rating": "ecchi",
+        "section": "🟡 เดี่ยว (เซ็กซี่)",
+        "tags": [
+          "bedroom",
+          "looking at viewer",
+          "soft lighting bedroom, bedroom lighting",
+          "sitting on bed, bedroom pose, bed sitting",
+          "inviting smile, seductive smile, come hither",
+          "knees raised, legs up, raising legs"
+        ]
+      },
+      {
+        "id": "sc_e_02",
+        "label": "🟡 เอนตัวบนโซฟา",
+        "mode": "solo",
+        "rating": "ecchi",
+        "section": "🟡 เดี่ยว (เซ็กซี่)",
+        "tags": [
+          "arched back, back arch",
+          "lying on couch, relaxing on sofa, couch pose",
+          "legs together, closed legs, legs shut",
+          "side view, profile view, side angle"
+        ]
+      },
+      {
+        "id": "sc_e_03",
+        "label": "🟡 หลังอาบน้ำ",
+        "mode": "solo",
+        "rating": "ecchi",
+        "section": "🟡 เดี่ยว (เซ็กซี่)",
+        "tags": [
+          "steam",
+          "wet hair",
+          "post shower, wet body, fresh from shower",
+          "wet body, soaked, drenched body, wet skin",
+          "flushed cheeks, red cheeks, blushing face",
+          "bare shoulders, off shoulder, exposed shoulder"
+        ]
+      },
+      {
+        "id": "sc_e_04",
+        "label": "🟡 เช้าตื่นนอน",
+        "mode": "solo",
+        "rating": "ecchi",
+        "section": "🟡 เดี่ยว (เซ็กซี่)",
+        "tags": [
+          "bed",
+          "messy hair",
+          "morning atmosphere, morning scene, waking up",
+          "sleepy expression, drowsy look, half awake",
+          "messy sheets, tangled bedding, rumpled bed",
+          "soft lighting, gentle light, warm light",
+          "relaxed pose, casual stance, at ease"
+        ]
+      },
+      {
+        "id": "sc_x_01",
+        "label": "🔞 โชว์ตัว",
+        "mode": "solo",
+        "rating": "nsfw",
+        "section": "🔞 เดี่ยว (18+)",
+        "tags": [
+          "nude",
+          "standing",
+          "confident",
+          "facing viewer, front facing, looking at camera",
+          "body display, full body view, showing body",
+          "studio lighting, professional lights, studio bg"
+        ]
+      },
+      {
+        "id": "sc_x_02",
+        "label": "🔞 นอนชูก้น",
+        "mode": "solo",
+        "rating": "nsfw",
+        "section": "🔞 เดี่ยว (18+)",
+        "tags": [
+          "presenting",
+          "looking back",
+          "bed",
+          "inviting pose",
+          "lying face down, prone position, face down",
+          "ass up, butt raised, presenting rear"
+        ]
+      },
+      {
+        "id": "sc_x_03",
+        "label": "🔞 นั่งอ้าขา",
+        "mode": "solo",
+        "rating": "nsfw",
+        "section": "🔞 เดี่ยว (18+)",
+        "tags": [
+          "sitting",
+          "legs spread",
+          "floor",
+          "nude",
+          "eye contact, direct gaze, locked eyes",
+          "explicit position, sexual pose, lewd pose"
+        ]
+      },
+      {
+        "id": "sc_x_04",
+        "label": "🔞 ถอดชุด",
+        "mode": "solo",
+        "rating": "nsfw",
+        "section": "🔞 เดี่ยว (18+)",
+        "tags": [
+          "stripping",
+          "seductive",
+          "standing",
+          "partially undressed, clothes coming off, undressing"
+        ]
+      },
+      {
+        "id": "sc_x_05",
+        "label": "🔞 ของเล่น",
+        "mode": "solo",
+        "rating": "nsfw",
+        "section": "🔞 เดี่ยว (18+)",
+        "tags": [
+          "vibrator",
+          "arched back",
+          "nude",
+          "moaning, ahh, vocal pleasure, moaning sound"
+        ]
+      },
+      {
+        "id": "sc_c_01",
+        "label": "💑 มิชชันนารี (หน้าบน)",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "👫 ท่าคู่รัก",
+        "tags": [
+          "missionary, facing each other, lying on back",
+          "mating press, legs up, deep penetration",
+          "lotus position, face to face sex, sitting wrap around",
+          "2people, couple, two people, 1boy 1girl",
+          "sensual expression, alluring look, seductive eyes"
+        ]
+      },
+      {
+        "id": "sc_c_02",
+        "label": "💑 ท่าหมา (ข้างหลัง)",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "👫 ท่าคู่รัก",
+        "tags": [
+          "doggystyle sex, sex from behind, doggy",
+          "doggystyle, from behind, all fours",
+          "ass focus, butt focus, rear view sex",
+          "2people, couple, two people, 1boy 1girl"
+        ]
+      },
+      {
+        "id": "sc_c_03",
+        "label": "💑 ขี่ม้า (ผู้หญิงบน)",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "👫 ท่าคู่รัก",
+        "tags": [
+          "cowgirl position, riding cock, girl on top, bouncing",
+          "straddling, sitting on top, lap straddle",
+          "2people, couple, two people, 1boy 1girl"
+        ]
+      },
+      {
+        "id": "sc_c_04",
+        "label": "💑 กอดรัด (นั่งตัก)",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "👫 ท่าคู่รัก",
+        "tags": [
+          "lotus position, face to face sex, sitting wrap around",
+          "legs wrapped around, waist squeeze",
+          "2people, couple, two people, 1boy 1girl",
+          "slow sex, gentle thrusting, intimate sex",
+          "loving expression, tender look, affectionate face"
+        ]
+      },
+      {
+        "id": "sc_c_05",
+        "label": "💑 กดแน่น (ขาแง้)",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "👫 ท่าคู่รัก",
+        "tags": [
+          "mating press, legs up, deep penetration",
+          "legs over shoulders, full nelson spread",
+          "pinned down, mating press, legs up, deep thrust position",
+          "2people, couple, two people, 1boy 1girl",
+          "intense, rough sex, hard"
+        ]
+      },
+      {
+        "id": "sc_c_06",
+        "label": "💑 โรแมนติก",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "👫 ท่าคู่รัก",
+        "tags": [
+          "slow sex, gentle thrusting, intimate sex",
+          "sensual expression, alluring look, seductive eyes",
+          "eye contact, direct gaze, locked eyes",
+          "loving expression, tender look, affectionate face",
+          "2people, couple, two people, 1boy 1girl",
+          "bedroom, bed, intimate setting, couple bedroom"
+        ]
+      },
+      {
+        "id": "sc_c_07",
+        "label": "💑 นอนคว่ำ (ข้างหลัง)",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "👫 ท่าคู่รัก",
+        "tags": [
+          "prone bone, face down, from behind, lying flat sex",
+          "pinned down, pressed down, weight on top",
+          "doggystyle, from behind, all fours",
+          "2people, couple, two people, 1boy 1girl"
+        ]
+      },
+      {
+        "id": "sc_c_08",
+        "label": "💑 หน้ากระจก",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "👫 ท่าคู่รัก",
+        "tags": [
+          "mirror sex, watching in mirror, reflection",
+          "doggystyle sex, sex from behind, doggy",
+          "eye contact, direct gaze, locked eyes",
+          "2people, couple, two people, 1boy 1girl"
+        ]
+      },
+      {
+        "id": "sc_g_01",
+        "label": "👥 สปิตโรส (หัว+ท้าย)",
+        "mode": "group",
+        "rating": "nsfw",
+        "section": "👥 ท่ากลุ่ม",
+        "tags": [
+          "spitroast, front and back, double service",
+          "blowjob, fellatio, sucking cock, oral sex",
+          "doggystyle sex, sex from behind, doggy",
+          "double penetration, airtight, dp",
+          "threesome, 3people, three people"
+        ]
+      },
+      {
+        "id": "sc_g_02",
+        "label": "👥 แก๊งแบง (รุมเดียว)",
+        "mode": "group",
+        "rating": "nsfw",
+        "section": "👥 ท่ากลุ่ม",
+        "tags": [
+          "gangbang, 1girl multiple boys, surrounded",
+          "double penetration, dp, vaginal and anal simultaneous",
+          "multiple males, 2boys, group of men",
+          "orgy, group sex, all participants, chaotic"
+        ]
+      },
+      {
+        "id": "sc_g_03",
+        "label": "👥 ดับเบิ้ลเจาะ (สองจุด)",
+        "mode": "group",
+        "rating": "nsfw",
+        "section": "👥 ท่ากลุ่ม",
+        "tags": [
+          "double penetration, dp, vaginal and anal simultaneous",
+          "double cock, two dicks, dual penetration",
+          "extreme stretch, gaping, wide open",
+          "filled"
+        ]
+      },
+      {
+        "id": "sc_g_04",
+        "label": "👥 ออร์จี้",
+        "mode": "group",
+        "rating": "nsfw",
+        "section": "👥 ท่ากลุ่ม",
+        "tags": [
+          "orgy, group sex, all participants, chaotic",
+          "1boy, multiple girls, reverse gangbang",
+          "group sex, multiple couples"
+        ]
+      },
+      {
+        "id": "sc_g_05",
+        "label": "👥 หมู่หนวดราก",
+        "mode": "group",
+        "rating": "nsfw",
+        "section": "👥 ท่ากลุ่ม",
+        "tags": [
+          "tentacle sex, slime, restrained",
+          "tentacle sex, multiple tentacles, overwhelmed",
+          "restrained, bound, strapped, held down"
+        ]
+      },
+      {
+        "id": "sc_p_01",
+        "label": "🚿 ห้องน้ำ",
+        "mode": "any",
+        "rating": "nsfw",
+        "section": "📍 สถานที่ / ฉาก",
+        "tags": [
+          "shower",
+          "wall",
+          "wet shower, dripping water, shower water",
+          "wet body, soaked, drenched body, wet skin",
+          "glass door, transparent wall, see through door"
+        ]
+      },
+      {
+        "id": "sc_p_02",
+        "label": "🏫 ห้องเรียน",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "📍 สถานที่ / ฉาก",
+        "tags": [
+          "school desk",
+          "secret",
+          "classroom, school room, school desks, blackboard"
+        ]
+      },
+      {
+        "id": "sc_p_03",
+        "label": "🌲 กลางป่า",
+        "mode": "any",
+        "rating": "nsfw",
+        "section": "📍 สถานที่ / ฉาก",
+        "tags": [
+          "forest",
+          "nature",
+          "outdoor sex, public sex, outside sex",
+          "public nudity, exhibitionism, exposed outdoors",
+          "ground level, floor level, lying on ground",
+          "risky situation, dangerous, public risk"
+        ]
+      },
+      {
+        "id": "sc_p_04",
+        "label": "🏥 คลินิก",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "📍 สถานที่ / ฉาก",
+        "tags": [
+          "hospital room, medical room, clinical setting",
+          "exam table, medical bed, patient bed",
+          "doctor patient scenario, taboo roleplay, risky",
+          "power play, dominance dynamic, taboo forbidden"
+        ]
+      },
+      {
+        "id": "sc_p_05",
+        "label": "🪟 หน้าต่าง",
+        "mode": "any",
+        "rating": "nsfw",
+        "section": "📍 สถานที่ / ฉาก",
+        "tags": [
+          "standing",
+          "from behind",
+          "against window, window sex, pressed on glass",
+          "city skyline, urban background, night city",
+          "public nudity, exhibitionism, exposed outdoors",
+          "risky situation, dangerous, public risk"
+        ]
+      },
+      {
+        "id": "sc_bd_01",
+        "label": "⛓️ BDSM (มัด/ควบคุม)",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "⛓️ อำนาจ / ควบคุม",
+        "tags": [
+          "collar",
+          "rope",
+          "bondage, BDSM, restraints, tied up",
+          "restrained, bound, strapped, held down",
+          "leash, collar leash, pet play",
+          "submissive, obedient, compliant",
+          "dominant, controlling, in charge, assertive"
+        ]
+      },
+      {
+        "id": "sc_bd_02",
+        "label": "⛓️ เฟมดอม (ผู้หญิงนำ)",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "⛓️ อำนาจ / ควบคุม",
+        "tags": [
+          "femdom",
+          "riding",
+          "face sitting, queening, sit on face",
+          "commanding look, authoritative expression, dominant",
+          "submissive, obedient, compliant"
+        ]
+      },
+      {
+        "id": "sc_bd_03",
+        "label": "⛓️ ชิบาริ (มัดเชือก)",
+        "mode": "couple",
+        "rating": "nsfw",
+        "section": "⛓️ อำนาจ / ควบคุม",
+        "tags": [
+          "shibari",
+          "suspended",
+          "full body bondage, hogtie, rope hogtie",
+          "rope bondage, shibari ties, elaborate rope",
+          "submissive expression, helpless look, vulnerable"
+        ]
+      }
+    ]
+  },
+  "body_addons": {
+    "_info": "ส่วนเสริมร่างกาย — เลือกเพิ่มเติมอิสระ ไม่ผูกกับ archetype",
+    "female_bust": {
+      "_label": "🌸 ขนาดหน้าอก",
+      "_applies_to": [
+        "female",
+        "futa"
+      ],
+      "entries": [
+        {
+          "id": "ba_fb_01",
+          "label": "◾ แบน",
+          "tags": [
+            "flat chest",
+            "small breasts"
+          ]
+        },
+        {
+          "id": "ba_fb_02",
+          "label": "🔵 เล็ก",
+          "tags": [
+            "small breasts",
+            "flat chest, small breasts, petite"
+          ]
+        },
+        {
+          "id": "ba_fb_03",
+          "label": "🟡 กลาง",
+          "tags": [
+            "medium breasts",
+            "medium breasts, average chest"
+          ]
+        },
+        {
+          "id": "ba_fb_04",
+          "label": "🔴 ใหญ่",
+          "tags": [
+            "large breasts",
+            "busty",
+            "large breasts, full chest"
+          ]
+        },
+        {
+          "id": "ba_fb_05",
+          "label": "🔴🔴 ใหญ่มาก",
+          "tags": [
+            "huge breasts",
+            "massive breasts, huge bust, gigantic breasts",
+            "huge breasts, very large breasts",
+            "cleavage"
+          ]
+        },
+        {
+          "id": "ba_fb_06",
+          "label": "💎 ทรงสวย",
+          "tags": [
+            "perky breasts",
+            "perfect figure, ideal shape",
+            "lifted up, being held",
+            "well proportioned, good figure"
+          ]
+        }
+      ]
+    },
+    "female_body": {
+      "_label": "💎 รูปทรงร่างกาย (หญิง)",
+      "_applies_to": [
+        "female",
+        "futa"
+      ],
+      "entries": [
+        {
+          "id": "ba_fo_01",
+          "label": "🌿 ผอมบาง",
+          "tags": [
+            "slim, slender, thin figure",
+            "slender",
+            "slim figure, lean body, slender",
+            "thin waist, slim waist"
+          ]
+        },
+        {
+          "id": "ba_fo_02",
+          "label": "🏋️ กล้ามเนื้อ",
+          "tags": [
+            "toned body",
+            "slightly toned, fit, athletic",
+            "defined abs",
+            "muscular girl, female muscles, buff girl"
+          ]
+        },
+        {
+          "id": "ba_fo_03",
+          "label": "🍑 เส้นโค้งสวย",
+          "tags": [
+            "curvy, hourglass figure, voluptuous",
+            "hourglass figure",
+            "wide hips",
+            "slim waist",
+            "voluptuous"
+          ]
+        },
+        {
+          "id": "ba_fo_04",
+          "label": "🌸 น่ารัก-ตัวเล็ก",
+          "tags": [
+            "petite body",
+            "short, petite height, small stature",
+            "cute features, doll-like face",
+            "small frame"
+          ]
+        },
+        {
+          "id": "ba_fo_05",
+          "label": "👑 สัดส่วนสมบูรณ์",
+          "tags": [
+            "perfect body, flawless figure",
+            "perfect proportions, ideal body",
+            "perfect figure, beautiful body, stunning physique",
+            "long legs",
+            "beautiful"
+          ]
+        },
+        {
+          "id": "ba_fo_06",
+          "label": "🍶 อ้วนกลม",
+          "tags": [
+            "chubby",
+            "plump",
+            "soft body",
+            "curvy figure, rounded body, full figure",
+            "fluffy, soft, plush"
+          ]
+        }
+      ]
+    },
+    "female_hips": {
+      "_label": "🍑 สะโพก / เอว",
+      "_applies_to": [
+        "female",
+        "futa"
+      ],
+      "entries": [
+        {
+          "id": "ba_fh_01",
+          "label": "◾ เล็ก",
+          "tags": [
+            "narrow hips",
+            "slim hips, narrow hips, slender waist",
+            "slim hips, narrow hips, athletic hips"
+          ]
+        },
+        {
+          "id": "ba_fh_02",
+          "label": "🟡 ปกติ",
+          "tags": [
+            "average hips, normal hips",
+            "normal waist, natural waist"
+          ]
+        },
+        {
+          "id": "ba_fh_03",
+          "label": "🔴 กว้าง",
+          "tags": [
+            "wide hips",
+            "wide hips, birthing hips, hourglass",
+            "wide hips, round hips, full hips",
+            "curvaceous, pronounced curves, voluptuous figure"
+          ]
+        },
+        {
+          "id": "ba_fh_04",
+          "label": "✨ เอวคอด",
+          "tags": [
+            "slim waist",
+            "corset waist, cinched, nipped in waist",
+            "hourglass figure, narrow waist, wide hips",
+            "tiny waist, very narrow waist"
+          ]
+        },
+        {
+          "id": "ba_fh_05",
+          "label": "🍑 ก้นใหญ่",
+          "tags": [
+            "large ass",
+            "round butt",
+            "big ass, plump butt, round bottom",
+            "thick thighs",
+            "big ass, large buttocks, bubble butt"
+          ]
+        }
+      ]
+    },
+    "male_build": {
+      "_label": "💪 รูปร่างร่างกาย (ชาย)",
+      "_applies_to": [
+        "male"
+      ],
+      "entries": [
+        {
+          "id": "ba_mb_01",
+          "label": "🌿 ผอมสูง",
+          "tags": [
+            "slim male",
+            "tall",
+            "lean, slender build, thin athletic",
+            "elegant figure, graceful proportions"
+          ]
+        },
+        {
+          "id": "ba_mb_02",
+          "label": "🏃 นักกีฬา",
+          "tags": [
+            "muscular, defined muscles, athletic build",
+            "fit, toned body, athletic physique",
+            "toned",
+            "athletic build, runner physique, lean muscle"
+          ]
+        },
+        {
+          "id": "ba_mb_03",
+          "label": "💪 กล้ามเนื้อ",
+          "tags": [
+            "muscular, ripped, bodybuilder",
+            "defined abs",
+            "broad shoulders",
+            "chest muscles",
+            "biceps"
+          ]
+        },
+        {
+          "id": "ba_mb_04",
+          "label": "🦁 แข็งแกร่ง",
+          "tags": [
+            "burly, stocky, broad shouldered",
+            "powerfully built",
+            "thick neck",
+            "massive arms",
+            "imposing figure, tall and muscular"
+          ]
+        },
+        {
+          "id": "ba_mb_05",
+          "label": "🌸 บิชูเน็น",
+          "tags": [
+            "slim build",
+            "lean physique",
+            "graceful posture",
+            "androgynous build",
+            "slender frame"
+          ]
+        }
+      ]
+    },
+    "nsfw_female_anatomy": {
+      "_label": "🔞 สัณฐาน (หญิง)",
+      "_applies_to": [
+        "female",
+        "futa"
+      ],
+      "_rating_required": "nsfw",
+      "entries": [
+        {
+          "id": "ba_nf_01",
+          "label": "🌸 ส่วนล่างเรียบ",
+          "tags": [
+            "shaved pussy",
+            "smooth",
+            "bare",
+            "shaved, hairless, bare"
+          ]
+        },
+        {
+          "id": "ba_nf_02",
+          "label": "🌿 ส่วนล่างธรรมชาติ",
+          "tags": [
+            "pubic hair",
+            "natural",
+            "trimmed",
+            "landing strip"
+          ]
+        },
+        {
+          "id": "ba_nf_03",
+          "label": "💧 เปียก",
+          "tags": [
+            "wet",
+            "aroused",
+            "glistening",
+            "dripping",
+            "pussy juice"
+          ]
+        },
+        {
+          "id": "ba_nf_04",
+          "label": "🩷 รอยรั่ว",
+          "tags": [
+            "creampie",
+            "cum inside",
+            "internal cumshot",
+            "leaking",
+            "dripping cum, cum drip"
+          ]
+        },
+        {
+          "id": "ba_nf_05",
+          "label": "🤰 หน้าอกน้ำนม",
+          "tags": [
+            "lactating",
+            "breast milk",
+            "dripping milk",
+            "erect nipples",
+            "milking"
+          ]
+        },
+        {
+          "id": "ba_nf_06",
+          "label": "🔴 หัวนมใหญ่",
+          "tags": [
+            "large nipples",
+            "puffy nipples",
+            "erect nipples",
+            "dark nipples, dark areola"
+          ]
+        }
+      ]
+    },
+    "nsfw_male_anatomy": {
+      "_label": "🔞 สัณฐาน (ชาย)",
+      "_applies_to": [
+        "male",
+        "futa"
+      ],
+      "_rating_required": "nsfw",
+      "entries": [
+        {
+          "id": "ba_nm_01",
+          "label": "🟡 ปกติ",
+          "tags": [
+            "average penis",
+            "erect",
+            "aroused male"
+          ]
+        },
+        {
+          "id": "ba_nm_02",
+          "label": "🔴 ใหญ่",
+          "tags": [
+            "large cock, big penis",
+            "thick cock, fat penis",
+            "veiny",
+            "impressive size"
+          ]
+        },
+        {
+          "id": "ba_nm_03",
+          "label": "🔴🔴 ใหญ่มาก",
+          "tags": [
+            "huge cock, massive penis",
+            "enormous size, very large",
+            "stretching",
+            "massive cock, huge erection"
+          ]
+        },
+        {
+          "id": "ba_nm_04",
+          "label": "💦 พร้อมปล่อย",
+          "tags": [
+            "pre-cum",
+            "leaking",
+            "body twitching, trembling",
+            "about to orgasm, climax approaching",
+            "throbbing"
+          ]
+        }
+      ]
+    },
+    "expression_state": {
+      "_label": "😳 สีหน้า / สภาพ",
+      "_applies_to": [
+        "female",
+        "male",
+        "futa",
+        "all"
+      ],
+      "_rating_required": "any",
+      "entries": [
+        {
+          "id": "ba_es_01",
+          "label": "😊 มีความสุข",
+          "tags": [
+            "blissful",
+            "smiling",
+            "genuine pleasure",
+            "joyful"
+          ]
+        },
+        {
+          "id": "ba_es_02",
+          "label": "😳 อาย",
+          "tags": [
+            "blushing",
+            "embarrassed",
+            "shy",
+            "face hidden, looking away, hiding",
+            "flushed"
+          ]
+        },
+        {
+          "id": "ba_es_03",
+          "label": "😤 ดื้อ-ต้าน",
+          "tags": [
+            "defiant",
+            "tsundere, embarrassed but cute",
+            "reluctant, hesitant expression",
+            "resistant, defiant expression",
+            "angry, aroused expression"
+          ]
+        },
+        {
+          "id": "ba_es_04",
+          "label": "🥵 อาเฮกาโอ (หน้าสุดสุข)",
+          "tags": [
+            "ahegao",
+            "rolling eyes",
+            "tongue out",
+            "drooling",
+            "mind break, ahegao, broken expression",
+            "ahegao, blissed expression, ecstasy"
+          ]
+        },
+        {
+          "id": "ba_es_05",
+          "label": "💧 ร้องไห้",
+          "tags": [
+            "crying",
+            "tears",
+            "teary eyes",
+            "overwhelmed",
+            "emotional"
+          ]
+        },
+        {
+          "id": "ba_es_06",
+          "label": "😪 ล้าแรง",
+          "tags": [
+            "exhausted",
+            "limp",
+            "after sex",
+            "satisfied",
+            "heavy breathing",
+            "spent"
+          ]
+        },
+        {
+          "id": "ba_es_07",
+          "label": "💦 เหงื่อ",
+          "tags": [
+            "sweating",
+            "glistening skin",
+            "hot",
+            "physical exertion",
+            "sweat drops"
+          ]
+        },
+        {
+          "id": "ba_es_08",
+          "label": "🫦 ร้องครวญ",
+          "tags": [
+            "moaning",
+            "mouth open",
+            "voice leaking",
+            "pleasure sounds",
+            "panting"
+          ]
+        }
+      ]
+    },
+    "male_body_detail": {
+      "_info": "Male body detail addon — chest width, waist, skin texture (Layer 3b)",
+      "entries": [
+        {
+          "label": "💪 อกกว้างบึกบึน",
+          "tags": [
+            "broad chest",
+            "wide chest",
+            "barrel chest",
+            "expansive torso"
+          ],
+          "gender": "male"
+        },
+        {
+          "label": "⚡ เอวแคบ V-taper",
+          "tags": [
+            "narrow waist",
+            "v-taper",
+            "tapered torso",
+            "slim waist male"
+          ],
+          "gender": "male"
+        },
+        {
+          "label": "🐻 รูปหมี (Bear)",
+          "tags": [
+            "bear body",
+            "stocky hairy man",
+            "chubby hairy",
+            "daddy bear"
+          ],
+          "gender": "male"
+        },
+        {
+          "label": "🏃 หุ่นนักกีฬาผอม",
+          "tags": [
+            "lean athletic",
+            "runner physique",
+            "trim waist",
+            "defined but slim"
+          ],
+          "gender": "male"
+        },
+        {
+          "label": "💧 ผิวมัน+เหงื่อ",
+          "tags": [
+            "oily skin",
+            "sweaty glow",
+            "glistening muscles",
+            "shiny body"
+          ],
+          "gender": "male"
+        },
+        {
+          "label": "🦁 ขนอก",
+          "tags": [
+            "chest hair",
+            "body hair",
+            "hairy chest",
+            "masculine hair"
+          ],
+          "gender": "male"
+        }
+      ]
+    },
+    "face_addon": {
+      "_info": "Face type addon — gender-aware face randomization (Layer 3b face fix)",
+      "entries": [
+        {
+          "label": "🌸 หน้าสวยธรรมชาติ",
+          "tags": [
+            "beautiful face",
+            "natural beauty",
+            "radiant face"
+          ],
+          "gender": "female"
+        },
+        {
+          "label": "🍡 หน้ากลมน่ารัก",
+          "tags": [
+            "round face",
+            "cute face",
+            "soft features",
+            "chubby cheeks"
+          ],
+          "gender": "female"
+        },
+        {
+          "label": "💎 หน้าเรียวเก๋",
+          "tags": [
+            "oval face",
+            "defined cheekbones",
+            "sharp features",
+            "elegant face"
+          ],
+          "gender": "female"
+        },
+        {
+          "label": "👶 หน้าเด็ก (Babyface)",
+          "tags": [
+            "baby face",
+            "youthful face",
+            "innocent look",
+            "fresh face"
+          ],
+          "gender": "female"
+        },
+        {
+          "label": "👑 หน้าสง่างาม",
+          "tags": [
+            "elegant face",
+            "regal features",
+            "refined",
+            "sophisticated"
+          ],
+          "gender": "female"
+        },
+        {
+          "label": "⚔️ หน้าหล่อเข้มแข็ง",
+          "tags": [
+            "handsome face",
+            "sharp jawline",
+            "masculine features",
+            "defined jaw",
+            "strong chin"
+          ],
+          "gender": "male"
+        },
+        {
+          "label": "🗿 หน้าดิบแมน",
+          "tags": [
+            "rugged face",
+            "rough features",
+            "weathered face",
+            "angular jaw",
+            "strong masculine features"
+          ],
+          "gender": "male"
+        },
+        {
+          "label": "✨ หน้าสะอาดหนุ่ม",
+          "tags": [
+            "clean-cut face",
+            "boyish face",
+            "smooth face",
+            "fresh-faced male"
+          ],
+          "gender": "male"
+        },
+        {
+          "label": "🎩 หน้าสุขุมผู้ใหญ่",
+          "tags": [
+            "mature handsome",
+            "distinguished face",
+            "seasoned man",
+            "dignified"
+          ],
+          "gender": "male"
+        }
+      ]
+    }
+  },
+  "outfit_templates": {
+    "_meta": {
+      "description": "ชุด/outfit เท่านั้น — ไม่มี character traits"
+    },
+    "entries": [
+      {
+        "id": "ct_f_09",
+        "label": "👸 เจ้าหญิง",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "princess dress, ball gown, tiara",
+          "tiara, princess crown, jeweled crown",
+          "elegant",
+          "jewelry",
+          "castle",
+          "soft lighting",
+          "flowy gown"
+        ]
+      },
+      {
+        "id": "ct_f_10",
+        "label": "👯 บันนี่เกิร์ล",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "bunny ears",
+          "bunny suit, playboy bunny, rabbit ears, leotard",
+          "leotard",
+          "fishnets",
+          "high heels, stilettos",
+          "handcuffs, wrist cuffs",
+          "bow tie"
+        ]
+      },
+      {
+        "id": "ct_f_11",
+        "label": "👙 ชุดว่ายน้ำ",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "bikini",
+          "beach",
+          "pool",
+          "wet skin",
+          "summer",
+          "sunlight",
+          "umbrella, holding umbrella"
+        ]
+      },
+      {
+        "id": "ct_f_12",
+        "label": "👘 กิโมโน",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "kimono",
+          "obi",
+          "japanese clothes, traditional japanese",
+          "floral print, flower print fabric",
+          "hair ornament, hair accessory, kanzashi",
+          "traditional",
+          "elegant"
+        ]
+      },
+      {
+        "id": "ct_f_13",
+        "label": "🩱 สาวโกธิค",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "gothic lolita",
+          "black dress",
+          "lace",
+          "corset",
+          "frills",
+          "choker",
+          "pale skin"
+        ]
+      },
+      {
+        "id": "ct_f_14",
+        "label": "🌸 ชุดยูกาตะ",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "yukata",
+          "obi",
+          "festival",
+          "summer evening, warm night",
+          "hair up, updo, bun",
+          "floral print, flower pattern",
+          "bare shoulders, off shoulder, exposed shoulders"
+        ]
+      },
+      {
+        "id": "ct_f_15",
+        "label": "🤸 เชียร์ลีดเดอร์",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "cheerleader uniform, pom poms, pleated skirt, midriff",
+          "pom poms",
+          "pleated skirt",
+          "team uniform, matching colors",
+          "energetic, lively",
+          "sporty, athletic wear, sport"
+        ]
+      },
+      {
+        "id": "ct_f_out_01",
+        "label": "👕 ลำลอง",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "casual clothes",
+          "t-shirt",
+          "jeans",
+          "sneakers, shoes"
+        ]
+      },
+      {
+        "id": "ct_f_out_02",
+        "label": "🌸 ชุดซัมเมอร์",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "sundress",
+          "summer dress, sundress, casual dress",
+          "light fabric, sheer, translucent clothing",
+          "floral print, flower print fabric"
+        ]
+      },
+      {
+        "id": "ct_f_out_03",
+        "label": "🏃 สปอร์ต",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "sports bra",
+          "shorts, sport shorts",
+          "athletic wear",
+          "sneakers, shoes"
+        ]
+      },
+      {
+        "id": "ct_f_out_04",
+        "label": "🎀 ลอลิต้า",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "lolita dress, gothic lolita, sweet lolita",
+          "petticoat, underskirt, crinoline",
+          "frilly dress, ruffled dress",
+          "lace"
+        ]
+      },
+      {
+        "id": "ct_f_out_05",
+        "label": "🔮 สาวไซไฟ",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👗 ชุดทั่วไป",
+        "tags": [
+          "futuristic clothes, cyberpunk outfit",
+          "sci-fi outfit, space suit, cyber suit",
+          "tight bodysuit, second skin, form fitting",
+          "glowing markings, luminescent"
+        ]
+      },
+      {
+        "id": "ct_f_25",
+        "label": "🟡🎀 ชุดชั้นใน",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "lingerie",
+          "lace bra",
+          "matching lingerie set, bra and panties",
+          "frills",
+          "bedroom",
+          "soft lighting",
+          "seductive pose"
+        ]
+      },
+      {
+        "id": "ct_f_26",
+        "label": "🟡🛁 หลังอาบน้ำ",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "post bath, fresh from bath, wrapped in towel",
+          "towel wrap",
+          "wet hair",
+          "steam",
+          "flushed skin",
+          "bathroom",
+          "barefoot, no shoes, bare feet"
+        ]
+      },
+      {
+        "id": "ct_f_27",
+        "label": "🟡🧣 เสื้อโอเวอร์ไซส์",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "oversized shirt",
+          "bare legs",
+          "no pants",
+          "casual",
+          "morning",
+          "domestic",
+          "unbuttoned"
+        ]
+      },
+      {
+        "id": "ct_f_28",
+        "label": "🟡🌸 ยูกาตะเปิด",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "yukata",
+          "open collar",
+          "bare shoulders, off shoulder, exposed shoulders",
+          "loose obi, partially undone kimono",
+          "festival night, lanterns, matsuri",
+          "inviting"
+        ]
+      },
+      {
+        "id": "ct_f_29",
+        "label": "🟡👗 ชุดสั้นรัดรูป",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "mini dress",
+          "tight fitting, form fitting, body hugging",
+          "thigh gap, exposed thigh",
+          "high heels, stilettos",
+          "seductive",
+          "party"
+        ]
+      },
+      {
+        "id": "out_u_01",
+        "label": "🎓 ชุดนักเรียน",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🏢 ชุดยูนิฟอร์ม",
+        "tags": [
+          "school uniform",
+          "serafuku",
+          "pleated skirt",
+          "white knee socks, knee high socks"
+        ]
+      },
+      {
+        "id": "out_u_02",
+        "label": "💊 ชุดพยาบาล",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🏢 ชุดยูนิฟอร์ม",
+        "tags": [
+          "nurse outfit",
+          "nurse cap",
+          "white uniform",
+          "stockings"
+        ]
+      },
+      {
+        "id": "out_u_03",
+        "label": "🧹 ชุดเมด",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🏢 ชุดยูนิฟอร์ม",
+        "tags": [
+          "maid outfit",
+          "apron",
+          "frills",
+          "headdress"
+        ]
+      },
+      {
+        "id": "out_u_04",
+        "label": "✈️ ชุดแอร์",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "🏢 ชุดยูนิฟอร์ม",
+        "tags": [
+          "flight attendant outfit, airline uniform",
+          "pencil skirt",
+          "scarf",
+          "high heels, stilettos"
+        ]
+      },
+      {
+        "id": "out_u_05",
+        "label": "👮 ชุดตำรวจ",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🏢 ชุดยูนิฟอร์ม",
+        "tags": [
+          "police uniform",
+          "cap",
+          "badge, emblem, insignia",
+          "utility belt, duty belt, equipment belt"
+        ]
+      },
+      {
+        "id": "out_u_06",
+        "label": "🧑‍⚕️ ชุดหมอ",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "🏢 ชุดยูนิฟอร์ม",
+        "tags": [
+          "doctor coat",
+          "doctor coat, lab coat, medical male",
+          "stethoscope",
+          "nurse outfit, scrubs, medical uniform"
+        ]
+      },
+      {
+        "id": "out_c_01",
+        "label": "👕 เสื้อยืด",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "👟 ลำลอง",
+        "tags": [
+          "t-shirt",
+          "casual clothes",
+          "jeans",
+          "sneakers, shoes"
+        ]
+      },
+      {
+        "id": "out_c_02",
+        "label": "🧥 ฮู้ดดี้",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "👟 ลำลอง",
+        "tags": [
+          "hoodie",
+          "sweatpants, jogger pants, casual pants",
+          "casual",
+          "hoodie, oversized top, casual wear"
+        ]
+      },
+      {
+        "id": "out_c_03",
+        "label": "🎽 สปอร์ต",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👟 ลำลอง",
+        "tags": [
+          "sports bra",
+          "yoga pants",
+          "athletic wear",
+          "gym wear, sport outfit, activewear"
+        ]
+      },
+      {
+        "id": "out_c_04",
+        "label": "🌸 ชุดซัมเมอร์",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👟 ลำลอง",
+        "tags": [
+          "sundress",
+          "summer dress, sundress, casual dress",
+          "floral print, flower print fabric",
+          "sandals"
+        ]
+      },
+      {
+        "id": "out_c_05",
+        "label": "🩱 ชุดว่ายน้ำ",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "👟 ลำลอง",
+        "tags": [
+          "bikini",
+          "swimsuit",
+          "beach wear"
+        ]
+      },
+      {
+        "id": "out_c_06",
+        "label": "👔 สูทชาย",
+        "gender": "male",
+        "rating": "sfw",
+        "section": "👟 ลำลอง",
+        "tags": [
+          "business suit",
+          "tie",
+          "dress shirt",
+          "formal"
+        ]
+      },
+      {
+        "id": "out_f_01",
+        "label": "👗 ชุดราตรี",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "✨ แฟนซี",
+        "tags": [
+          "evening gown",
+          "evening gown, formal dress, elegant dress",
+          "elegant",
+          "high heels, stilettos"
+        ]
+      },
+      {
+        "id": "out_f_02",
+        "label": "💍 ชุดเจ้าสาว",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "✨ แฟนซี",
+        "tags": [
+          "bridal dress, wedding gown, white veil",
+          "veil, bridal veil, face veil",
+          "white dress, white gown, bridal gown",
+          "bouquet, flowers, holding flowers"
+        ]
+      },
+      {
+        "id": "out_f_03",
+        "label": "🎀 ลอลิต้า",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "✨ แฟนซี",
+        "tags": [
+          "lolita dress, gothic lolita, sweet lolita",
+          "frilly dress, ruffled dress",
+          "petticoat, underskirt, crinoline",
+          "lace"
+        ]
+      },
+      {
+        "id": "out_f_04",
+        "label": "⛩️ ยูกาตะ",
+        "gender": "female",
+        "rating": "sfw",
+        "section": "✨ แฟนซี",
+        "tags": [
+          "yukata",
+          "obi",
+          "yukata, festival clothes, matsuri outfit",
+          "geta, wooden sandals, japanese footwear"
+        ]
+      },
+      {
+        "id": "out_f_05",
+        "label": "🩸 สไตล์โกธิค",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "✨ แฟนซี",
+        "tags": [
+          "gothic dress, dark lace gown",
+          "black lace",
+          "choker",
+          "dark makeup"
+        ]
+      },
+      {
+        "id": "out_f_06",
+        "label": "🤖 ไซไฟ",
+        "gender": "all",
+        "rating": "sfw",
+        "section": "✨ แฟนซี",
+        "tags": [
+          "futuristic clothes, cyberpunk outfit",
+          "sci-fi armor, futuristic armor, mech suit",
+          "glowing markings, luminescent",
+          "cyberpunk"
+        ]
+      },
+      {
+        "id": "out_e_01",
+        "label": "🟡 ชุดชั้นใน",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "lingerie",
+          "lace bra",
+          "matching lingerie set, bra and panties",
+          "garter belt, thigh strap"
+        ]
+      },
+      {
+        "id": "out_e_02",
+        "label": "🟡 เสื้อโอเวอร์ไซส์",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "oversized shirt",
+          "no pants",
+          "bare legs",
+          "side slit dress, high slit skirt"
+        ]
+      },
+      {
+        "id": "out_e_03",
+        "label": "🟡 ชุดสั้นรัดรูป",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "mini dress",
+          "bodycon dress, tight dress, figure hugging",
+          "thigh gap, exposed thigh",
+          "revealing"
+        ]
+      },
+      {
+        "id": "out_e_04",
+        "label": "🟡 ชุดบันนี่",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "bunny suit, playboy bunny, rabbit ears, leotard",
+          "leotard",
+          "bunny ears",
+          "fishnet stockings",
+          "bow tie"
+        ]
+      },
+      {
+        "id": "out_e_05",
+        "label": "🟡 ชุดแมวน้ำ",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🟡 เซ็กซี่ / เอ็คชิ",
+        "tags": [
+          "cat lingerie, kitten bra, cat ear accessories",
+          "cat ears, nekomimi",
+          "black bodysuit, latex suit, tight black outfit",
+          "tail"
+        ]
+      }
+    ]
+  },
+  "body_state": {
+    "_meta": {
+      "description": "สภาพร่างกาย — nude/topless/ฯลฯ"
+    },
+    "entries": [
+      {
+        "id": "ct_f_nude_01",
+        "label": "🔞 เปลือย",
+        "gender": "female",
+        "rating": "nsfw",
+        "section": "🔞 สภาพร่างกาย",
+        "tags": [
+          "nude"
+        ]
+      },
+      {
+        "id": "ct_f_nude_02",
+        "label": "🟡 เปิดบน",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🔞 สภาพร่างกาย",
+        "tags": [
+          "topless"
+        ]
+      },
+      {
+        "id": "ct_f_nude_03",
+        "label": "🟡 ชุดชั้นในเท่านั้น",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🔞 สภาพร่างกาย",
+        "tags": [
+          "underwear, bra and panties"
+        ]
+      },
+      {
+        "id": "ct_f_nude_04",
+        "label": "🟡 ผ้าขนหนู",
+        "gender": "female",
+        "rating": "ecchi",
+        "section": "🔞 สภาพร่างกาย",
+        "tags": [
+          "towel"
+        ]
+      },
+      {
+        "id": "ct_m_nude_01",
+        "label": "🔞 เปลือย (ชาย)",
+        "gender": "male",
+        "rating": "nsfw",
+        "section": "🔞 สภาพร่างกาย",
+        "tags": [
+          "nude male"
+        ]
+      }
+    ]
+  }
+}

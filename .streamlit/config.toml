@@ -1,0 +1,8 @@
+[client]
+toolbarMode = "viewer"
+showSidebarNavigation = false
+
+[ui]
+# ซ่อนทั้ง hamburger menu และ sidebar navigation ของ Streamlit อย่างสมบูรณ์
+hideTopBar = true
+hideSidebarNav = true
